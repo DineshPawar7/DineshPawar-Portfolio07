@@ -4,14 +4,16 @@ import { usePathname } from 'next/navigation';
 import { Card } from './Card';
 import { Header } from './Header';
 import { Button } from './Button';
+import HireMePopup from './Popup';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 
 export default function LayoutShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isToolsSection = pathname.startsWith('/tools');
+  const isCreatorSection =
+    pathname.startsWith('/tools') || pathname.startsWith('/resources');
 
-  if (isToolsSection) {
+  if (isCreatorSection) {
     return (
       <>
         <SiteHeader />
@@ -33,6 +35,7 @@ export default function LayoutShell({ children }: { children: React.ReactNode })
         </div>
       </div>
       <Button />
+      <HireMePopup />
     </>
   );
 }

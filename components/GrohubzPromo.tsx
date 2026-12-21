@@ -6,7 +6,7 @@ type GrohubzPromoProps = {
   context?: string;
 };
 
-/**
+/** 
  * Every tool on this site funnels attention toward grohubz.com.
  * This component is the single source of that message so copy stays
  * consistent no matter which of the 25 tools renders it.

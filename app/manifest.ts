@@ -2,10 +2,10 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Dinesh Pawar - Full Stack Developer',
+    name: 'Dinesh Pawar - Developer Portfolio & Creator Tools',
     short_name: 'Dinesh Pawar',
     description:
-      'Full Stack Web Developer & SaaS Builder from India. Expert in React, Node.js, Next.js, and MongoDB.',
+      'Full Stack Developer portfolio and free Instagram creator tools by Dinesh Pawar.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0a0a0a',

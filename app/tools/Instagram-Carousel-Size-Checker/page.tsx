@@ -10,11 +10,11 @@ export function generateMetadata(): Metadata {
     title: tool.title,
     description: tool.description,
     keywords: [tool.keyword],
-    alternates: { canonical: `/${SLUG}` },
+    alternates: { canonical: `/tools/${SLUG}` },
     openGraph: {
       title: tool.title,
       description: tool.description,
-      url: `/${SLUG}`,
+      url: `/tools/${SLUG}`,
       type: "website",
     },
     twitter: {

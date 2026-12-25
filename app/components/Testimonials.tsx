@@ -2,28 +2,18 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import Image, { StaticImageData } from 'next/image';
-import Testimonials1 from '@/public/images/review5.png';
-import Testimonials2 from '@/public/images/review4.png';
-import Testimonials3 from '@/public/images/review3.png';
-import Testimonials4 from '@/public/images/review2.png';
-import Testimonials5 from '@/public/images/review1.png';
-
-
 
 interface Testimonial {
   id: number;
-  image: StaticImageData;
-  alt: string;
+  name: string;
+  business: string;
+  project: string;
+  text: string;
 }
 
-const testimonials: Testimonial[] = [
-  { id: 1, image: Testimonials5, alt: 'Client Testimonial 1' },
-  { id: 2, image: Testimonials2, alt: 'Client Testimonial 2' },
-  { id: 3, image: Testimonials3, alt: 'Client Testimonial 3' },
-  { id: 4, image: Testimonials4, alt: 'Client Testimonial 4' },
-  { id: 5, image: Testimonials1, alt: 'Client Testimonial 5' },
-];
+// Text entered by Dinesh after each client confirms the quote. Replace or remove
+// an entry if the client asks to be removed.
+const testimonials: Testimonial[] = [];
 
 const containerVariants = {
   hidden: { opacity: 0, y: 50 },
@@ -51,31 +41,42 @@ export const Testimonials = () => {
         Client <span className="text-primary">Testimonials</span>
       </motion.h2>
 
-      <motion.div
-        variants={containerVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, amount: 0.3 }}
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
-      >
-       {testimonials.map(({ id, image, alt }) => (
-  <motion.div
-    key={id}
-    variants={itemVariants}
-    className="group bg-[#1a1a1a] border border-white/10 p-4 rounded-2xl transition-all duration-500 hover:border-primary/40 hover:shadow-xl"
-  >
-    <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-dark">
-      <Image
-        src={image}
-        alt={alt}
-        fill
-        className="object-contain transition-transform duration-500 group-hover:scale-105"
-        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-      />
-    </div>
-  </motion.div>
-))}
-      </motion.div>
+      {testimonials.length === 0 ? (
+        <p className="text-gray-400 max-w-2xl leading-relaxed">
+          Written testimonials are collected only with each client&#39;s permission. When a
+          client agrees to a review, it is published here with the client&#39;s name, the
+          business and the project it relates to. In the meantime, see the{' '}
+          <a href="/projects" className="text-primary underline">
+            project list
+          </a>{' '}
+          for live work.
+        </p>
+      ) : (
+        <motion.div
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.3 }}
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          {testimonials.map(({ id, name, business, project, text }) => (
+            <motion.figure
+              key={id}
+              variants={itemVariants}
+              className="bg-[#1a1a1a] border border-white/10 p-6 rounded-2xl flex flex-col"
+            >
+              <blockquote className="text-gray-300 leading-relaxed flex-grow">
+                &ldquo;{text}&rdquo;
+              </blockquote>
+              <figcaption className="mt-4 text-sm">
+                <span className="text-white font-semibold">{name}</span>
+                <span className="text-gray-500"> · {business}</span>
+                <span className="block text-gray-500">{project}</span>
+              </figcaption>
+            </motion.figure>
+          ))}
+        </motion.div>
+      )}
     </section>
   );
 };

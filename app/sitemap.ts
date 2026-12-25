@@ -1,43 +1,38 @@
 import { MetadataRoute } from 'next';
+import { pages } from '@/app/lib/seoContent';
 import { TOOLS } from '@/data/tools';
 import { RESOURCES } from '@/data/resources';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://dineshpawar.work';
 
-  const routes = [
-    { path: '', priority: 1.0, changeFrequency: 'weekly' as const },
-    { path: '/projects', priority: 0.9, changeFrequency: 'monthly' as const },
-    { path: '/experience', priority: 0.9, changeFrequency: 'monthly' as const },
-    { path: '/education', priority: 0.8, changeFrequency: 'yearly' as const },
-    { path: '/skills', priority: 0.8, changeFrequency: 'monthly' as const },
-    { path: '/contact', priority: 0.9, changeFrequency: 'yearly' as const },
-    { path: '/github', priority: 0.7, changeFrequency: 'weekly' as const },
-    { path: '/youtube', priority: 0.7, changeFrequency: 'weekly' as const },
-    { path: '/testimonials', priority: 0.7, changeFrequency: 'monthly' as const },
-    { path: '/resume', priority: 0.8, changeFrequency: 'monthly' as const },
-    { path: '/about', priority: 0.8, changeFrequency: 'monthly' as const },
-    // Creator resource hub (separate audience, but on same domain for authority)
-    { path: '/tools', priority: 0.95, changeFrequency: 'weekly' as const },
-    { path: '/resources', priority: 0.9, changeFrequency: 'weekly' as const },
-  ];
+  const contentRoutes = pages.map((page) => ({
+    url: `${baseUrl}${page.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: page.type === 'service_hub' ? 0.95 : 0.8,
+  }));
 
   const toolRoutes = TOOLS.map((tool) => ({
-    path: `/tools/${tool.slug}`,
-    priority: 0.8,
+    url: `${baseUrl}/tools/${tool.slug}`,
+    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
+    priority: 0.8,
   }));
 
   const resourceRoutes = RESOURCES.map((r) => ({
-    path: `/resources/${r.slug}`,
-    priority: 0.85,
+    url: `${baseUrl}/resources/${r.slug}`,
+    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
+    priority: 0.85,
   }));
 
-  return [...routes, ...resourceRoutes, ...toolRoutes].map((route) => ({
-    url: `${baseUrl}${route.path}`,
-    lastModified: new Date(),
-    changeFrequency: route.changeFrequency,
-    priority: route.priority,
-  }));
+  return [
+    { url: baseUrl, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 1.0 },
+    { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.8 },
+    { url: `${baseUrl}/industries`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.8 },
+    ...contentRoutes,
+    ...resourceRoutes,
+    ...toolRoutes,
+  ];
 }

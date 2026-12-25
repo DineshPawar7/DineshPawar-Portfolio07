@@ -31,24 +31,24 @@ export const metadata: Metadata = {
 
   metadataBase: new URL('https://dineshpawar.work'),
   title: {
-    default: 'Dinesh Pawar - Full Stack Developer | India\'s Top Web Developer',
-    template: '%s | Dinesh Pawar - Full Stack Developer',
+    default: 'Dinesh Pawar: MERN Stack Developer and SaaS Builder',
+    template: '%s | Dinesh Pawar',
   },
-    description: 'Dinesh Pawar is a Full Stack Developer and SaaS builder from India, creating scalable products with React, Next.js, Node.js and MongoDB.',
+  description:
+    'Dinesh Pawar is a full stack (MERN) web developer and SaaS builder. Business websites, web apps and Shopify apps for businesses in Vaijapur and Chhatrapati Sambhajinagar, Maharashtra.',
   keywords: [
     'Dinesh Pawar',
     'Full Stack Developer',
-    'Web Developer India',
+    'MERN Stack Developer',
+    'Freelance Web Developer Maharashtra',
+    'Website Developer Vaijapur',
+    'Website Developer Chhatrapati Sambhajinagar',
     'React Developer',
     'Node.js Developer',
-    'SaaS Builder',
-    'MERN Stack Developer',
     'Next.js Developer',
-    'Best Web Developer India',
-    'Freelance Web Developer',
-    'Portfolio Website',
+    'SaaS Builder',
   ],
-  authors: [{ name: 'Dinesh Pawar', url: 'https://dineshpawar.work' }],
+  authors: [{ name: 'Dinesh Pawar', url: 'https://dineshpawar.work/about' }],
   creator: 'Dinesh Pawar',
   publisher: 'Dinesh Pawar',
   robots: {
@@ -66,9 +66,10 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     url: 'https://dineshpawar.work',
-    title: 'Dinesh Pawar - Full Stack Developer | India\'s Top Web Developer',
-    description: 'Full Stack Web Developer & SaaS Builder focused on building scalable digital products. Expert in React, Node.js, Next.js, and MongoDB.',
-    siteName: 'Dinesh Pawar Portfolio',
+    title: 'Dinesh Pawar: MERN Stack Developer and SaaS Builder',
+    description:
+      'Full stack (MERN) web developer and SaaS builder. Business websites, web apps and Shopify apps for businesses in Vaijapur and Chhatrapati Sambhajinagar, Maharashtra.',
+    siteName: 'Dinesh Pawar',
     images: [
       {
         url: '/og-image.jpg',
@@ -80,8 +81,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dinesh Pawar - Full Stack Developer',
-    description: 'Full Stack Web Developer & SaaS Builder from India',
+    title: 'Dinesh Pawar: MERN Stack Developer and SaaS Builder',
+    description:
+      'Full stack (MERN) web developer and SaaS builder. Business websites, web apps and Shopify apps for businesses in Vaijapur and Chhatrapati Sambhajinagar, Maharashtra.',
     creator: '@DineshPawarr07',
     images: ['/og-image.jpg'],
   },
@@ -89,40 +91,74 @@ export const metadata: Metadata = {
   category: 'technology',
 };
 
+const siteUrl = 'https://dineshpawar.work';
+
+const personJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': `${siteUrl}#dinesh`,
+      name: 'Dinesh Pawar',
+      url: siteUrl,
+      jobTitle: 'Full Stack Web Developer',
+      description:
+        'Dinesh Pawar is a full stack (MERN) web developer and SaaS builder who builds websites and web apps for businesses in Vaijapur and Chhatrapati Sambhajinagar, Maharashtra.',
+      knowsAbout: [
+        'MongoDB',
+        'Express.js',
+        'React',
+        'Node.js',
+        'Next.js',
+        'TypeScript',
+        'Tailwind CSS',
+        'PostgreSQL',
+        'Prisma',
+        'Redis',
+        'AWS',
+        'Docker',
+        'Shopify app development',
+      ],
+      alumniOf: {
+        '@type': 'EducationalOrganization',
+        name: 'Hi-Tech Institute of Technology, Aurangabad',
+      },
+      sameAs: [
+        'https://github.com/DineshPawar7',
+        'https://www.linkedin.com/in/dineshpawar07/',
+        'https://www.youtube.com/@DineshPawarr07',
+        'https://www.instagram.com/dineshpawarr07/',
+      ],
+    },
+    {
+      '@type': 'ProfessionalService',
+      '@id': `${siteUrl}#service`,
+      name: 'Dinesh Pawar',
+      url: `${siteUrl}/freelance-web-developer`,
+      telephone: '+918446862383',
+      email: 'dineshpawarr07@gmail.com',
+      founder: { '@id': `${siteUrl}#dinesh` },
+      areaServed: [
+        { '@type': 'City', name: 'Vaijapur' },
+        { '@type': 'City', name: 'Chhatrapati Sambhajinagar' },
+        { '@type': 'City', name: 'Aurangabad' },
+      ],
+      knowsAbout: [
+        'Business website development',
+        'E-commerce website development',
+        'Custom web application development',
+        'Shopify app development',
+      ],
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Person',
-    name: 'Dinesh Pawar',
-    url: 'https://dineshpawar.work',
-    image: 'https://dineshpawar.work/logo.png',
-    jobTitle: 'Full Stack Developer',
-    worksFor: {
-      '@type': 'Organization',
-      name: 'Freelance',
-    },
-    address: {
-      '@type': 'PostalAddress',
-      addressCountry: 'India',
-    },
-    sameAs: [
-      'https://www.linkedin.com/in/dineshpawar07/',
-      'https://github.com/DineshPawar7',
-      'https://www.youtube.com/@DineshPawarr07',
-      'https://www.instagram.com/dineshpawarr07/',
-      'https://www.fiverr.com/s/kXxm2xg',
-    ],
-    description:
-      'Full Stack Web Developer and SaaS Builder from India with 1+ year of professional experience building scalable web applications.',
-    alumniOf: {
-      '@type': 'EducationalOrganization',
-      name: 'Hi-Tech Institute of Technology, Aurangabad',
-    },
-  };
+  const jsonLd = personJsonLd;
 
   return (
     <html lang="en" className={`${inter.variable} ${poppins.variable}`}>

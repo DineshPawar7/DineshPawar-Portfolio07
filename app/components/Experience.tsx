@@ -14,7 +14,7 @@ const experiences = [
       'Perform functional and manual testing to identify bugs and ensure release quality.',
     ],
     period: 'Oct 2026',
-    time: 'Presnet',
+    time: 'Current',
   },
   {
     title: 'Frontend Developer (Intern)',

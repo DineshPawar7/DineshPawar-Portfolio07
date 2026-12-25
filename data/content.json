@@ -1,0 +1,3205 @@
+{
+ "version": "3.0",
+ "updated": "2026-12-25",
+ "site": "https://dineshpawar.work",
+ "target_locations": [
+  "Vaijapur",
+  "Chhatrapati Sambhajinagar (Aurangabad)"
+ ],
+ "business": {
+  "name": "Dinesh Pawar",
+  "phone": "+918446862383",
+  "whatsapp": null,
+  "email": null,
+  "address": null,
+  "starting_prices": null,
+  "delivery_timelines": null,
+  "support_terms": null,
+  "sameAs": [
+   "https://github.com/DineshPawar7",
+   "https://www.linkedin.com/in/dineshpawar07/",
+   "https://www.youtube.com/@DineshPawarr07",
+   "https://www.instagram.com/dineshpawarr07/"
+  ],
+  "projects": [
+   {
+    "name": "Grohubz",
+    "url": "https://grohubz.com"
+   },
+   {
+    "name": "MH Bharti",
+    "url": "https://mhbharti.in"
+   },
+   {
+    "name": "MERN Engineers",
+    "url": "https://mernengineers.netlify.app"
+   }
+  ],
+  "rule": "Render a field only when it is not null. Never fill it by guessing."
+ },
+ "owner_must_confirm": [
+  "WhatsApp number is same as phone",
+  "email",
+  "freelancing is allowed by current job contract",
+  "service list and process wording",
+  "Marathi text read and approved"
+ ],
+ "pages": [
+  {
+   "type": "service_hub",
+   "slug": "/freelance-web-developer",
+   "lang": "en",
+   "title": "Freelance Web Developer for Vaijapur & Sambhajinagar",
+   "meta_description": "Hire Dinesh Pawar, a MERN and Next.js developer, for business websites, web apps and Shopify apps in Vaijapur and Chhatrapati Sambhajinagar.",
+   "h1": "Freelance Web Developer for Vaijapur and Chhatrapati Sambhajinagar",
+   "primary_keyword": "freelance web developer in Chhatrapati Sambhajinagar",
+   "secondary_keywords": [
+    "freelance website developer Vaijapur",
+    "local website developer",
+    "MERN stack freelancer Aurangabad"
+   ],
+   "answer_block": "Dinesh Pawar is a full stack web developer who takes freelance work from businesses in Vaijapur and Chhatrapati Sambhajinagar. He builds business websites, online stores, web applications and Shopify apps using React, Next.js, Node.js and MongoDB. You can call or WhatsApp +91 8446862383 to discuss a project.",
+   "sections": [
+    {
+     "h2": "What can I build for your business?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Type of website",
+        "Suits",
+        "Main job"
+       ],
+       "rows": [
+        [
+         "Business website",
+         "Shops, clinics, institutes, service providers",
+         "Show what you do and bring calls"
+        ],
+        [
+         "Catalogue website",
+         "Dealers, distributors, manufacturers",
+         "Show products and collect enquiries"
+        ],
+        [
+         "Online store",
+         "Brands and retailers that deliver",
+         "Take orders and payments"
+        ],
+        [
+         "Web application",
+         "Businesses with repeated manual work",
+         "Manage bookings, records or leads"
+        ],
+        [
+         "Shopify app",
+         "Shopify store owners",
+         "Add a feature the store does not have"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How does a project run?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "You explain your business, your customers and what is not working today.",
+        "I send a written scope listing pages, features, timeline and price.",
+        "We agree the design before development starts.",
+        "You review a working preview on your phone and give changes.",
+        "The site goes live, and we check the contact buttons, forms and search indexing together."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What have I built?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Grohubz, a SaaS product for Instagram DM automation.",
+        "MH Bharti, a job posting website running on AWS with MongoDB and S3.",
+        "A custom Shopify app for clothing size recommendations.",
+        "MERN Engineers, a freelance services website built from a Figma design."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What should you keep ready before we start?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Business name, address, phone number and working hours",
+        "A list of products or services",
+        "Real photos of your shop, work or team",
+        "Your logo, if you have one",
+        "Two or three websites you like, with a note on why"
+       ]
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Do you work only with large businesses?",
+     "answer": "No. A single-page website for a small shop is a valid project. The scope depends on what the site needs to do."
+    },
+    {
+     "question": "Which technology do you use?",
+     "answer": "React and Next.js for the front end, Node.js with MongoDB or PostgreSQL where a back end is needed."
+    },
+    {
+     "question": "Do you build WordPress websites?",
+     "answer": "My work is on the React, Next.js and Node.js stack and on Shopify apps. If WordPress is what you need, say so early."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/blog/website-cost-chhatrapati-sambhajinagar"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "location",
+   "slug": "/website-developer-vaijapur",
+   "lang": "en",
+   "title": "Website Developer in Vaijapur | Dinesh Pawar",
+   "meta_description": "Website developer for Vaijapur shops, clinics, classes, agro dealers and hotels. Mobile friendly sites with call and WhatsApp buttons.",
+   "h1": "Website Developer in Vaijapur",
+   "primary_keyword": "website developer in Vaijapur",
+   "secondary_keywords": [
+    "best website developer in Vaijapur",
+    "website design Vaijapur",
+    "web designer in Vaijapur",
+    "वैजापूर वेबसाइट डेव्हलपर"
+   ],
+   "answer_block": "Dinesh Pawar is a freelance website developer serving businesses in Vaijapur, Maharashtra. He builds mobile friendly business websites, product catalogues, booking forms and web applications with React, Next.js and Node.js. Call or WhatsApp +91 8446862383 with your requirement to get a written scope and quote.",
+   "sections": [
+    {
+     "h2": "Why does a Vaijapur business need a website?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Many people check a business on their phone before visiting it. They want to know where you are, when you are open, what you sell and how to reach you. A website gives those answers in one place that you control."
+      },
+      {
+       "type": "p",
+       "text": "Social media pages help, but posts move down and details get buried. A website keeps your services, photos, prices you choose to show and contact buttons in a fixed place that search engines can read."
+      }
+     ]
+    },
+    {
+     "h2": "Which website suits your business?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Business",
+        "Useful features"
+       ],
+       "rows": [
+        [
+         "Kirana, clothing, electronics or furniture shop",
+         "Product categories, WhatsApp enquiry, map link"
+        ],
+        [
+         "Clinic or diagnostic lab",
+         "Doctor details, timings, appointment request"
+        ],
+        [
+         "Coaching class or school",
+         "Courses, batches, admission enquiry form"
+        ],
+        [
+         "Agro input dealer or farm equipment seller",
+         "Product list, season wise availability, call button"
+        ],
+        [
+         "Hotel, restaurant or function hall",
+         "Menu or packages, photos, booking enquiry"
+        ],
+        [
+         "Builder or property dealer",
+         "Project listings, site visit request"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What should a local website include?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Your exact business name, address and phone number",
+        "Buttons to call, message on WhatsApp and open directions",
+        "Real photos instead of stock images",
+        "Text in the language your customers read, including Marathi",
+        "Fast loading on an ordinary mobile connection"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do we work together?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "A call to understand your business and budget.",
+        "A written scope with price and timeline.",
+        "A preview you can open on your phone.",
+        "Changes, launch and a short walkthrough of how to get updates made."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "मराठीत माहिती",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "वैजापूरमधील दुकान, दवाखाना, क्लास, कृषी सेवा केंद्र किंवा हॉटेलसाठी मोबाईलवर व्यवस्थित दिसणारी वेबसाइट बनवता येते. आपल्या व्यवसायाची माहिती पाठवा आणि कोटेशनसाठी +91 8446862383 वर कॉल किंवा व्हॉट्सअॅप करा."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "How much does a website cost in Vaijapur?",
+     "answer": "It depends on the number of pages, whether you need online payment or a login area, and who prepares the text and photos. Ask for a written quote that separates development from yearly domain and hosting charges."
+    },
+    {
+     "question": "Can the website be in Marathi?",
+     "answer": "Yes. A website can be built in Marathi, English or both. Have a person who reads Marathi well check the final text."
+    },
+    {
+     "question": "Will my website come first on Google?",
+     "answer": "No developer can promise that. A clear, fast website with a verified Google Business Profile improves your chances of being found."
+    },
+    {
+     "question": "Do I also need a Google Business Profile?",
+     "answer": "If customers visit you or you visit them, yes. It is free and helps you appear on Google Maps."
+    }
+   ],
+   "internal_links": [
+    "/freelance-web-developer",
+    "/blog/website-developer-vaijapur-how-to-choose",
+    "/blog/vaijapur-shop-online",
+    "/industries/agriculture-dealers",
+    "/website-developer-chhatrapati-sambhajinagar"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "location",
+   "slug": "/website-developer-chhatrapati-sambhajinagar",
+   "lang": "en",
+   "title": "Website Developer in Chhatrapati Sambhajinagar (Aurangabad)",
+   "meta_description": "Freelance website developer for Chhatrapati Sambhajinagar businesses, manufacturers, institutes and startups. React, Next.js and Node.js.",
+   "h1": "Website Developer in Chhatrapati Sambhajinagar (Aurangabad)",
+   "primary_keyword": "website developer in Chhatrapati Sambhajinagar",
+   "secondary_keywords": [
+    "best website developer in Chhatrapati Sambhajinagar",
+    "website developer in Aurangabad",
+    "web developer in Chh Sambhajinagar",
+    "छत्रपती संभाजीनगर वेबसाइट डिझाइन"
+   ],
+   "answer_block": "Dinesh Pawar is a freelance full stack developer building websites and web applications for businesses in Chhatrapati Sambhajinagar (Aurangabad). His work covers business websites, B2B catalogues, online stores, dashboards and Shopify apps using React, Next.js, Node.js and MongoDB. Call or WhatsApp +91 8446862383 for a quote.",
+   "sections": [
+    {
+     "h2": "Who is this service for?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Manufacturers and suppliers around Waluj, Chikalthana and Shendra who need a product and capability website",
+        "Hospitals, clinics and labs that want clear service pages and appointment requests",
+        "Colleges, coaching institutes and training centres that collect admission enquiries",
+        "Hotels and travel businesses serving visitors to Ajanta and Ellora",
+        "Retail brands that want to sell online",
+        "Founders who need a first version of a web product"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Freelancer or agency: which should you choose?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Point",
+        "Freelance developer",
+        "Agency"
+       ],
+       "rows": [
+        [
+         "Who you talk to",
+         "The person writing the code",
+         "Often an account or project manager"
+        ],
+        [
+         "Team size",
+         "One person",
+         "Several specialists"
+        ],
+        [
+         "Best fit",
+         "Small and medium projects",
+         "Large projects needing design, ads and content together"
+        ],
+        [
+         "Main risk",
+         "Depends on one person",
+         "Higher overhead and hand-offs"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If you need daily marketing, video and advertising along with a website, an agency may suit you better. If you need a website or application built well and want direct contact with the developer, a freelancer is a sensible choice."
+      }
+     ]
+    },
+    {
+     "h2": "What can a custom web application do?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "When a spreadsheet and WhatsApp stop being enough, a web application can hold enquiries, orders, bookings, fees or stock in one place with separate logins for staff. Start with the one process that wastes the most time, then add more."
+      }
+     ]
+    },
+    {
+     "h2": "What should you check before hiring?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Open two or three live projects on your phone.",
+        "Ask who will own the domain, hosting account and source code.",
+        "Get the scope, price and timeline in writing.",
+        "Ask what happens if something breaks after launch."
+       ]
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Do you serve businesses listed under Aurangabad?",
+     "answer": "Yes. Aurangabad is the former name of Chhatrapati Sambhajinagar and many people still search with it."
+    },
+    {
+     "question": "Can you redesign an existing website?",
+     "answer": "Yes. Before redesigning, note which pages already get visitors so their addresses can be kept or redirected."
+    },
+    {
+     "question": "Can you add online payment?",
+     "answer": "A payment gateway can be integrated. The business has to complete the gateway provider's verification with its own documents."
+    }
+   ],
+   "internal_links": [
+    "/freelance-web-developer",
+    "/blog/website-cost-chhatrapati-sambhajinagar",
+    "/industries/manufacturers",
+    "/blog/manufacturer-website-waluj-midc",
+    "/website-developer-vaijapur"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "industry",
+   "slug": "/industries/hospitals-clinics",
+   "lang": "en",
+   "title": "Website for Clinics and Hospitals | Vaijapur, Sambhajinagar",
+   "meta_description": "Clinic and hospital websites with doctor profiles, timings, services and appointment requests for Vaijapur and Sambhajinagar.",
+   "h1": "Website for Clinics and Hospitals",
+   "primary_keyword": "clinic website developer Sambhajinagar",
+   "secondary_keywords": [
+    "hospital website Vaijapur",
+    "doctor website design Aurangabad"
+   ],
+   "answer_block": "A clinic website should tell patients which doctor is available, what is treated, when the clinic is open and how to reach it. I build mobile friendly clinic and hospital websites with appointment request forms for Vaijapur and Chhatrapati Sambhajinagar.",
+   "sections": [
+    {
+     "h2": "What problem does a website solve for clinics and hospitals?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Patients and their families often search in a hurry. If timings, location and phone number are hard to find, they keep looking. A clear website also reduces repeated calls about basic questions."
+      }
+     ]
+    },
+    {
+     "h2": "Which pages should the website have?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Home with timings and emergency contact",
+        "Doctor profiles with real qualifications",
+        "Departments or treatments",
+        "Appointment request",
+        "Location and directions"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which features are useful?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Feature",
+        "Why it helps"
+       ],
+       "rows": [
+        [
+         "Click to call",
+         "Fast contact from a phone"
+        ],
+        [
+         "Appointment request form",
+         "Collects details outside busy hours"
+        ],
+        [
+         "Marathi and English text",
+         "Easier for families to read"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How is this different in Vaijapur and Sambhajinagar?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A Vaijapur clinic usually needs a simple site with timings, doctors and directions. A larger hospital in Sambhajinagar may need separate department pages so each speciality can be found."
+      }
+     ]
+    },
+    {
+     "h2": "What should you be careful about?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Follow the advertising and conduct rules that apply to your medical registration. Avoid guaranteed cure claims, and collect only the patient details you need."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Can patients book online?",
+     "answer": "They can send a request, which your staff confirm. Live slot booking needs someone to keep the schedule updated."
+    },
+    {
+     "question": "Should reports be on the website?",
+     "answer": "Only with proper logins and security, planned as a separate feature."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer",
+    "/blog/clinic-website-checklist"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "industry",
+   "slug": "/industries/schools-coaching",
+   "lang": "en",
+   "title": "Website for Schools and Coaching Classes",
+   "meta_description": "School and coaching class websites with courses, batches, results and admission enquiry forms for Vaijapur and Sambhajinagar.",
+   "h1": "Website for Schools and Coaching Classes",
+   "primary_keyword": "coaching class website Sambhajinagar",
+   "secondary_keywords": [
+    "school website developer Vaijapur",
+    "admission website Aurangabad"
+   ],
+   "answer_block": "A school or coaching website helps parents compare courses, batch timings, faculty and admission steps before visiting. I build admission friendly websites with enquiry forms for institutes in Vaijapur and Chhatrapati Sambhajinagar.",
+   "sections": [
+    {
+     "h2": "What problem does a website solve for schools and coaching classes?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Admission questions repeat every season. Parents ask about courses, fees, timings and faculty. A website answers these and collects enquiries in one list instead of scattered messages."
+      }
+     ]
+    },
+    {
+     "h2": "Which pages should the website have?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Courses and batches",
+        "Faculty",
+        "Results you can prove",
+        "Admission process",
+        "Notices",
+        "Contact and campus photos"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which features are useful?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Feature",
+        "Why it helps"
+       ],
+       "rows": [
+        [
+         "Enquiry form",
+         "Keeps leads with course and phone number"
+        ],
+        [
+         "Notice board",
+         "Parents see updates in one place"
+        ],
+        [
+         "Downloadable forms",
+         "Fewer visits for paperwork"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How is this different in Vaijapur and Sambhajinagar?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In Vaijapur, parents from nearby villages may check on a phone before travelling, so directions and timings matter. In Sambhajinagar, where many classes compete, a separate page per course explains what makes each one different."
+      }
+     ]
+    },
+    {
+     "h2": "What should you be careful about?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Publish student names and photos only with permission, and show results only when you can prove them."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Can fees be paid online?",
+     "answer": "Yes, with a payment gateway verified in the institute's name."
+    },
+    {
+     "question": "Can staff post notices themselves?",
+     "answer": "Yes, if an admin panel is included in the scope."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer",
+    "/blog/coaching-class-admission-website"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "industry",
+   "slug": "/industries/hotels-restaurants",
+   "lang": "en",
+   "title": "Website for Hotels and Restaurants",
+   "meta_description": "Hotel, restaurant and function hall websites with rooms, menus, photos and booking enquiries in Vaijapur and Sambhajinagar.",
+   "h1": "Website for Hotels and Restaurants",
+   "primary_keyword": "hotel website developer Sambhajinagar",
+   "secondary_keywords": [
+    "restaurant website Vaijapur",
+    "function hall website Aurangabad"
+   ],
+   "answer_block": "A hotel or restaurant website shows rooms or menu, real photos, location and a direct way to enquire. I build these for hotels, restaurants and function halls in Vaijapur and Chhatrapati Sambhajinagar.",
+   "sections": [
+    {
+     "h2": "What problem does a website solve for hotels and restaurants?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Listing apps bring customers but control how you appear and may charge commission. Your own website gives returning guests and event customers a direct way to reach you."
+      }
+     ]
+    },
+    {
+     "h2": "Which pages should the website have?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Rooms or menu",
+        "Photo gallery",
+        "Function packages",
+        "Location and nearby landmarks",
+        "Booking enquiry"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which features are useful?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Feature",
+        "Why it helps"
+       ],
+       "rows": [
+        [
+         "WhatsApp enquiry",
+         "Quick questions about dates"
+        ],
+        [
+         "Digital menu with QR code",
+         "Easy to update and share"
+        ],
+        [
+         "Map link",
+         "Helps travellers find you"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How is this different in Vaijapur and Sambhajinagar?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Sambhajinagar receives visitors heading to Ajanta and Ellora, so English pages and distance information help. In Vaijapur, family functions and highway travellers make hall packages, parking and timings more important."
+      }
+     ]
+    },
+    {
+     "h2": "What should you be careful about?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Keep prices and menu current, and use your own photos."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Do I need online room booking?",
+     "answer": "For a few rooms an enquiry form is usually enough. Live booking needs availability to be updated without fail."
+    },
+    {
+     "question": "Can I keep using listing apps?",
+     "answer": "Yes. Your website works alongside them."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer",
+    "/blog/website-vs-google-business-profile"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "industry",
+   "slug": "/industries/manufacturers",
+   "lang": "en",
+   "title": "Website for Manufacturers in Sambhajinagar and Vaijapur",
+   "meta_description": "B2B websites for manufacturers with product specifications, capabilities, certificates and quote requests.",
+   "h1": "Website for Manufacturers in Sambhajinagar and Vaijapur",
+   "primary_keyword": "manufacturer website developer Sambhajinagar",
+   "secondary_keywords": [
+    "industrial website design Waluj",
+    "B2B catalogue website Aurangabad"
+   ],
+   "answer_block": "A manufacturer website should let a buyer check your products, processes, capacity and certificates, then request a quote. I build B2B catalogue websites for manufacturers around Chhatrapati Sambhajinagar and Vaijapur.",
+   "sections": [
+    {
+     "h2": "What problem does a website solve for manufacturers?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A purchase team shortlisting suppliers needs facts. A brochure sent on request is slow, while clear web pages can be checked and shared inside the buyer's company."
+      }
+     ]
+    },
+    {
+     "h2": "Which pages should the website have?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Products with specifications",
+        "Manufacturing capabilities and machines",
+        "Quality process and certificates",
+        "Industries served",
+        "Request for quotation"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which features are useful?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Feature",
+        "Why it helps"
+       ],
+       "rows": [
+        [
+         "Quote form with file upload",
+         "Buyers can attach drawings"
+        ],
+        [
+         "Downloadable brochure",
+         "Easy to circulate"
+        ],
+        [
+         "Searchable catalogue",
+         "Helps with many part types"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How is this different in Vaijapur and Sambhajinagar?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Units in the Waluj, Chikalthana and Shendra areas often sell to other businesses, so specifications and capacity matter most. Smaller units near Vaijapur may start with a compact product site and phone enquiry."
+      }
+     ]
+    },
+    {
+     "h2": "What should you be careful about?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Do not publish client names, drawings or logos without written permission."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "How detailed should specifications be?",
+     "answer": "Enough for a buyer to judge fit: material, sizes, tolerance and standards where they apply."
+    },
+    {
+     "question": "Is a Marathi version needed?",
+     "answer": "For business buyers English is usually the first choice. Add Marathi or Hindi if your buyers ask for it."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer",
+    "/blog/manufacturer-website-waluj-midc"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "industry",
+   "slug": "/industries/agriculture-dealers",
+   "lang": "en",
+   "title": "Website for Agro Dealers and Farm Businesses",
+   "meta_description": "Websites for krushi seva kendra, farm equipment sellers and agri businesses in Vaijapur and Sambhajinagar.",
+   "h1": "Website for Agro Dealers and Farm Businesses",
+   "primary_keyword": "krushi seva kendra website Vaijapur",
+   "secondary_keywords": [
+    "agriculture business website Vaijapur",
+    "farm equipment website Sambhajinagar"
+   ],
+   "answer_block": "An agro dealer website lists seeds, fertilisers, equipment or services with a simple call or WhatsApp button, preferably in Marathi. I build such websites for agri businesses in Vaijapur and Chhatrapati Sambhajinagar.",
+   "sections": [
+    {
+     "h2": "What problem does a website solve for agro dealers and farm businesses?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Farmers want to know whether an item is available before travelling to the shop. A simple product list and a phone button save a wasted trip."
+      }
+     ]
+    },
+    {
+     "h2": "Which pages should the website have?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Product categories",
+        "Brands you are authorised to sell",
+        "Season wise information",
+        "Shop timings and directions",
+        "Enquiry"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which features are useful?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Feature",
+        "Why it helps"
+       ],
+       "rows": [
+        [
+         "Marathi interface",
+         "Matches how customers read"
+        ],
+        [
+         "Large buttons",
+         "Easy to use on any phone"
+        ],
+        [
+         "Availability notes",
+         "Reduces repeat calls"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How is this different in Vaijapur and Sambhajinagar?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Around Vaijapur, farming drives much local buying, so season based updates are useful. Sambhajinagar suppliers who sell to dealers may need a catalogue with bulk enquiry."
+      }
+     ]
+    },
+    {
+     "h2": "What should you be careful about?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Sell and describe regulated inputs only as your licence allows. Do not give crop dosage advice without a qualified source."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Can prices be shown?",
+     "answer": "Yes, if you can keep them updated. Otherwise invite an enquiry."
+    },
+    {
+     "question": "Can farmers order online?",
+     "answer": "Possible, but check licence and delivery conditions first. Enquiry is a simpler start."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer",
+    "/blog/vaijapur-shop-online"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "industry",
+   "slug": "/industries/retail-shops",
+   "lang": "en",
+   "title": "Online Store and Website for Retail Shops",
+   "meta_description": "Shop websites and online stores for clothing, furniture, electronics and grocery retailers in Vaijapur and Sambhajinagar.",
+   "h1": "Online Store and Website for Retail Shops",
+   "primary_keyword": "shop website developer Vaijapur",
+   "secondary_keywords": [
+    "online store developer Sambhajinagar",
+    "ecommerce website Aurangabad"
+   ],
+   "answer_block": "A retail shop can start with a catalogue and WhatsApp ordering, then add online payment when orders justify it. I build shop websites and online stores for retailers in Vaijapur and Chhatrapati Sambhajinagar.",
+   "sections": [
+    {
+     "h2": "What problem does a website solve for retail shops?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Customers ask for photos, sizes and availability one by one on chat. A catalogue answers most of this and lets them send one clear enquiry."
+      }
+     ]
+    },
+    {
+     "h2": "Which pages should the website have?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Categories",
+        "Product details",
+        "New arrivals",
+        "Delivery and return terms",
+        "Contact and directions"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which features are useful?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Feature",
+        "Why it helps"
+       ],
+       "rows": [
+        [
+         "WhatsApp order button",
+         "Low effort first step"
+        ],
+        [
+         "Stock status",
+         "Avoids disappointment"
+        ],
+        [
+         "Payment gateway",
+         "For prepaid orders"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How is this different in Vaijapur and Sambhajinagar?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A Vaijapur shop with local customers may need only a catalogue and pickup. A Sambhajinagar brand delivering across the city may need cart, payment and delivery areas."
+      }
+     ]
+    },
+    {
+     "h2": "What should you be careful about?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Publish clear return and refund terms before taking payments."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Shopify or a custom store?",
+     "answer": "Shopify is quicker for a standard store. A custom build suits unusual workflows."
+    },
+    {
+     "question": "Who adds new products?",
+     "answer": "You or your staff, if an admin panel is included."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer",
+    "/blog/ecommerce-website-sambhajinagar"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/website-cost-chhatrapati-sambhajinagar",
+   "lang": "en",
+   "title": "Website Cost in Chhatrapati Sambhajinagar: What You Pay For",
+   "meta_description": "What decides website price in Chhatrapati Sambhajinagar: pages, features, content, domain, hosting and support, plus how to compare quotes.",
+   "h1": "How Much Does a Website Cost in Chhatrapati Sambhajinagar?",
+   "primary_keyword": "website cost in Chhatrapati Sambhajinagar",
+   "secondary_keywords": [
+    "website price in Aurangabad",
+    "website banane ka kharcha",
+    "business website charges"
+   ],
+   "answer_block": "Website cost in Chhatrapati Sambhajinagar depends on the number of pages, design work, features such as payment or login, content preparation and support after launch. Domain and hosting are usually recurring charges. Compare written quotes line by line instead of choosing by the total figure alone.",
+   "sections": [
+    {
+     "h2": "Why do two quotes for the same website differ so much?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The word website covers very different work. One person means a single page with a phone number. Another means a store with payment, delivery areas and staff logins. Until both developers have the same written requirement, their prices cannot be compared."
+      },
+      {
+       "type": "p",
+       "text": "Quotes also differ in what they leave out. A low figure may exclude text writing, photographs, hosting, changes after delivery or search setup. These show up later as extra bills or as a site that was never finished."
+      }
+     ]
+    },
+    {
+     "h2": "What decides the development price?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Factor",
+        "Lower effort",
+        "Higher effort"
+       ],
+       "rows": [
+        [
+         "Pages",
+         "One to five",
+         "Many service or product pages"
+        ],
+        [
+         "Design",
+         "Adapted from a proven layout",
+         "Designed from scratch"
+        ],
+        [
+         "Features",
+         "Call, WhatsApp, contact form",
+         "Payment, booking, login, dashboard"
+        ],
+        [
+         "Content",
+         "You supply text and photos",
+         "Developer prepares them"
+        ],
+        [
+         "Languages",
+         "One",
+         "Two or three"
+        ],
+        [
+         "Data",
+         "None to move",
+         "Old products or records to import"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which costs repeat every year?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Domain name renewal, such as a .in or .com address",
+        "Hosting, which varies with traffic and whether there is a database",
+        "Business email, if you want an address on your own domain",
+        "Paid services such as SMS, maps or payment gateway fees",
+        "Maintenance, if you want someone to handle updates"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Ask for each of these separately, and ask which provider and account they will be in."
+      }
+     ]
+    },
+    {
+     "h2": "What should a written quote contain?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "List of pages",
+        "List of features, described in plain words",
+        "Who provides text and photos",
+        "Number of design and change rounds",
+        "Timeline and payment stages",
+        "Recurring charges",
+        "Ownership of domain, hosting and code",
+        "Support period after launch and its limits"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How can you reduce the cost without reducing quality?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Start smaller. Decide the one action you want from a visitor, such as a call or an admission enquiry, and build around it. Prepare your own text and photos. Delay features you are not ready to operate. An online store that nobody updates costs money without bringing orders."
+      }
+     ]
+    },
+    {
+     "h2": "Is a free website builder enough?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "For testing an idea, it can be. The limits usually appear in design control, moving your data elsewhere and recurring plan charges. If your business depends on the site, check those limits before you put in your time."
+      }
+     ]
+    },
+    {
+     "h2": "When is a higher price justified?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pay more when the site has to do real work: take money, hold customer records or run a daily process. These need testing, security and backups. A decorative page does not."
+      }
+     ]
+    },
+    {
+     "h2": "What should you send to get an accurate quote?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "What your business does and where it is",
+        "Who your customers are",
+        "What the website must do",
+        "Pages or features you have in mind",
+        "Your budget range and the date you need it"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What does each type of website involve?",
+     "blocks": [
+      {
+       "type": "h3",
+       "text": "Single page website"
+      },
+      {
+       "type": "p",
+       "text": "One scrolling page with your introduction, services, photos, location and contact buttons. It suits a new business or a single service. The work is mostly layout and writing, so it is the quickest to deliver. Its limit is search: one page cannot cover many services well."
+      },
+      {
+       "type": "h3",
+       "text": "Multi page business website"
+      },
+      {
+       "type": "p",
+       "text": "Separate pages for each service, an about page and a contact page. This suits clinics, institutes, contractors and consultants. Each service page can answer its own questions, which helps both visitors and search engines."
+      },
+      {
+       "type": "h3",
+       "text": "Catalogue website"
+      },
+      {
+       "type": "p",
+       "text": "Products are grouped into categories and each has details and an enquiry button. Effort grows with the number of products and with how clean your product data is. Decide early whether your staff will add products themselves."
+      },
+      {
+       "type": "h3",
+       "text": "Online store"
+      },
+      {
+       "type": "p",
+       "text": "Cart, checkout, payment, order emails and stock all need to work together and be tested. The store also needs policies and someone to process orders. Budget for the running work, not only the build."
+      },
+      {
+       "type": "h3",
+       "text": "Web application"
+      },
+      {
+       "type": "p",
+       "text": "Logins, roles, records and reports make this software rather than a brochure. It should be quoted after the workflow has been written down, usually in phases."
+      }
+     ]
+    },
+    {
+     "h2": "How does content affect the price and timeline?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Content is where small projects stall. If you send clear service descriptions, a price list where you want one and good photos, work moves quickly. If the developer has to interview you, write the text and arrange photography, that is real work and should appear in the quote as its own line."
+      }
+     ]
+    },
+    {
+     "h2": "How can you compare two quotes fairly?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Write one requirement document and give the same copy to both.",
+        "Mark each item as included, extra or missing in each quote.",
+        "Add one year of recurring charges to the development price.",
+        "Check a live project from each developer on your phone.",
+        "Ask what a small change after launch will cost."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What costs appear later if you do not plan?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "New pages, redesign because the site was not built for mobile, moving from a provider you cannot control, and recovering a domain registered in someone else's name. Clear ownership and a simple design that can grow prevent most of these."
+      }
+     ]
+    },
+    {
+     "h2": "What does this mean for a Sambhajinagar business?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A service business that wants calls should spend on clear service pages and contact actions first. A manufacturer should spend on product and capability detail. A retailer should test demand with a catalogue before paying for a full store. Put the money where your customers make their decision."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Is it a one time payment?",
+     "answer": "Development may be one time, but domain and hosting renew. Maintenance is optional and should be agreed separately."
+    },
+    {
+     "question": "Why should I not choose the cheapest quote?",
+     "answer": "You can choose it if it covers the same written scope. Check what is excluded before deciding."
+    },
+    {
+     "question": "How long does a website take?",
+     "answer": "It depends on scope and how quickly content and feedback arrive. Ask for a timeline with stages."
+    },
+    {
+     "question": "Should I pay yearly maintenance?",
+     "answer": "Pay for it if you expect regular changes or run payments and logins. A small static site may only need occasional paid updates."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer",
+    "/blog/website-developer-vaijapur-how-to-choose"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/website-developer-vaijapur-how-to-choose",
+   "lang": "en",
+   "title": "How to Choose the Best Website Developer in Vaijapur",
+   "meta_description": "A practical checklist to choose a website developer in Vaijapur: live work, ownership, written quote, mobile quality and support.",
+   "h1": "How to Choose the Best Website Developer in Vaijapur",
+   "primary_keyword": "best website developer in Vaijapur",
+   "secondary_keywords": [
+    "website developer near Vaijapur",
+    "website designer Vaijapur",
+    "वैजापूर वेबसाइट"
+   ],
+   "answer_block": "The best website developer for a Vaijapur business is one who can show live work, explains things in your language, puts scope and price in writing, keeps the domain in your name and tells you what support you will get. Judge these points rather than advertising claims.",
+   "sections": [
+    {
+     "h2": "What does best mean for your business?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "There is no official ranking of website developers in Vaijapur. A developer who suits a school may not suit a farm equipment dealer. Best means the person who understands your customers, delivers what was agreed and can be reached afterwards."
+      }
+     ]
+    },
+    {
+     "h2": "Which questions should you ask first?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Can I open websites you have built?",
+        "What exactly did you do on each one?",
+        "Will the domain be registered in my name?",
+        "Who gets the hosting login and source code?",
+        "What is included in the price and what is extra?",
+        "How will changes be handled after launch?"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do you check a developer's work in five minutes?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Open a live site on your own phone using mobile data. See whether it loads quickly, whether text is readable without zooming and whether the call button works. Fill the contact form if there is one and ask if the message arrived. These simple checks tell you more than a portfolio screenshot."
+      }
+     ]
+    },
+    {
+     "h2": "What are the warning signs?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Warning sign",
+        "Why it matters"
+       ],
+       "rows": [
+        [
+         "Promises first position on Google",
+         "Rankings cannot be guaranteed"
+        ],
+        [
+         "No written scope",
+         "Disputes over what was included"
+        ],
+        [
+         "Domain bought in developer's name",
+         "You may lose your address"
+        ],
+        [
+         "Only screenshots, no live links",
+         "Work cannot be verified"
+        ],
+        [
+         "Full payment asked before any preview",
+         "Higher risk for you"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Local or remote developer: which is better?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A developer who knows the area may understand local customers and language more easily. Much website work can still be done over calls and WhatsApp. What matters is response time, clear communication and written terms. Ask whether meeting in person is possible if that is important to you."
+      }
+     ]
+    },
+    {
+     "h2": "What should you prepare before meeting?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Write down your business details, main products or services, photos, and the one result you want from the website. Note questions customers ask you again and again. These become the most useful content on the site."
+      }
+     ]
+    },
+    {
+     "h2": "How should payment be arranged?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Stages protect both sides: an advance to start, a payment after design approval and the balance at launch is one common pattern. Keep a written record of each payment and each change requested."
+      }
+     ]
+    },
+    {
+     "h2": "Where does Dinesh Pawar fit?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "I am a MERN stack developer offering freelance website work to Vaijapur businesses. You can check my live projects, ask the questions above and compare my answers with others. That is the right way to decide."
+      }
+     ]
+    },
+    {
+     "h2": "Freelancer, agency or a website builder: which fits?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Option",
+        "Good when",
+        "Watch for"
+       ],
+       "rows": [
+        [
+         "Freelancer",
+         "You want direct contact and a focused scope",
+         "Availability and backup"
+        ],
+        [
+         "Agency",
+         "You need design, content and marketing together",
+         "Who actually does your work"
+        ],
+        [
+         "Website builder",
+         "You have time and simple needs",
+         "Plan charges and limits"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "None is automatically best. Choose by the job you need done."
+      }
+     ]
+    },
+    {
+     "h2": "What should you ask about search visibility?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ask what will be done, not what position you will get. A sensible answer includes a unique title for each page, readable text rather than text inside images, fast mobile loading, a sitemap, Search Console setup and help with your Google Business Profile. Be careful if the plan is hundreds of near identical pages or bought links."
+      }
+     ]
+    },
+    {
+     "h2": "What should the written agreement cover?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pages and features",
+        "Price, payment stages and recurring charges",
+        "Timeline and what you must supply",
+        "Number of change rounds",
+        "Ownership of domain, hosting, code and content",
+        "Support period and response time",
+        "What happens if either side stops the project"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How should you test the preview?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Open every page on your phone.",
+        "Tap the call, WhatsApp and map buttons.",
+        "Submit each form and confirm it arrives.",
+        "Check spellings of names, address and prices.",
+        "Ask someone unfamiliar with your business to find your timings."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Send all changes in one list with screenshots. It saves time for both sides."
+      }
+     ]
+    },
+    {
+     "h2": "What should you receive at handover?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Domain account access, hosting access, source code or a clear statement of platform, admin logins, a short guide for updates and the date of the next renewal. Change shared passwords and keep them safe."
+      }
+     ]
+    },
+    {
+     "h2": "How do different Vaijapur businesses judge fit?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A clinic should look for clear timings and careful handling of patient details. A class should check that enquiry forms work and notices can be updated. An agro dealer should check Marathi text and large call buttons. A shop should check how quickly a new product can be added."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Can a developer guarantee Google ranking?",
+     "answer": "No. A developer can build a sound site and help with search basics."
+    },
+    {
+     "question": "What if my developer stops responding?",
+     "answer": "If the domain, hosting and code are in your control, another developer can continue the work."
+    },
+    {
+     "question": "Should the developer visit my shop?",
+     "answer": "A visit can help with photos and understanding the business. Calls and video can cover many projects. Agree this before you start."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/freelance-web-developer",
+    "/blog/website-cost-chhatrapati-sambhajinagar"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/vaijapur-shop-online",
+   "lang": "en",
+   "title": "How to Take Your Vaijapur Shop Online: Step by Step",
+   "meta_description": "A step by step guide for Vaijapur shop owners: Google Business Profile, WhatsApp, a catalogue website and when to add online payment.",
+   "h1": "How to Take Your Vaijapur Shop Online",
+   "primary_keyword": "online business in Vaijapur",
+   "secondary_keywords": [
+    "shop website Vaijapur",
+    "dukan online kaise kare",
+    "website for shop in Vaijapur"
+   ],
+   "answer_block": "A Vaijapur shop can go online in stages: claim a free Google Business Profile, set up WhatsApp Business, publish a simple catalogue website and add online payment only after regular orders begin. Each stage should work before you spend on the next one.",
+   "sections": [
+    {
+     "h2": "Where should a small shop start?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Start with being findable. Many owners think going online means selling on an app with delivery. For a neighbourhood shop, the first win is simpler: when someone searches, they should find your correct name, location, timings and number."
+      }
+     ]
+    },
+    {
+     "h2": "Step 1: How do you set up a Google Business Profile?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Sign in with a Google account that the business controls.",
+        "Add your real shop name, category, address and phone.",
+        "Complete the verification Google asks for.",
+        "Add timings, photos and products."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Do not add keywords to the shop name. Keep holiday timings updated."
+      }
+     ]
+    },
+    {
+     "h2": "Step 2: How does WhatsApp Business help?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "It gives you a business profile, a catalogue and quick replies for common questions. Use one number for business so customers and staff are not confused. Send promotions only to people who agreed to receive them."
+      }
+     ]
+    },
+    {
+     "h2": "Step 3: When do you need your own website?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "When you want a fixed address for your full range, more detail than a chat catalogue allows, or pages that can appear in search for what you sell. A first website can be small: home, categories, about, and contact."
+      }
+     ]
+    },
+    {
+     "h2": "What should go on each product or category page?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "A clear name customers actually use",
+        "Real photos",
+        "Sizes, models or variants",
+        "Price or a way to ask for it",
+        "Availability and pickup or delivery details"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Step 4: Should you accept online payment?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A UPI QR code at the counter is enough for in-shop sales. A website payment gateway makes sense when customers order remotely and you can pack, deliver and handle returns. Write your return terms first."
+      }
+     ]
+    },
+    {
+     "h2": "Which mistakes waste money?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Mistake",
+        "Better approach"
+       ],
+       "rows": [
+        [
+         "Building a full store on day one",
+         "Start with a catalogue"
+        ],
+        [
+         "Uploading products and never updating",
+         "List fewer and keep them current"
+        ],
+        [
+         "Copying photos from other sites",
+         "Take your own"
+        ],
+        [
+         "No one assigned to reply",
+         "Name a person and reply hours"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do you tell customers you are online?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Put a QR code at the counter and on bills, add the website to your signboard and visiting card, and share product links on WhatsApp. Ask satisfied customers for honest Google reviews."
+      }
+     ]
+    },
+    {
+     "h2": "How do you know it is working?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Count calls, WhatsApp enquiries and customers who say they found you online. Review after three months and improve what people actually use."
+      }
+     ]
+    },
+    {
+     "h2": "What should you decide before spending money?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Write down who your customers are. Are they people in Vaijapur town, families from nearby villages or buyers in other places? Note how they reach you today and what they ask on the phone. This decides whether you need only visibility, a catalogue or ordering."
+      }
+     ]
+    },
+    {
+     "h2": "How do you take good product photos with a phone?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Use daylight near a window or outside in shade",
+        "Keep a plain background",
+        "Clean the lens and the product",
+        "Take front, side and close up views",
+        "Show size with a familiar object where useful"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What should the home page of a shop website say?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The shop name, what you sell, that you are in Vaijapur, timings, a call button, a WhatsApp button and directions. A visitor should understand all of this without scrolling far."
+      }
+     ]
+    },
+    {
+     "h2": "How should you handle WhatsApp orders?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Confirm item, size or model and price.",
+        "Confirm pickup or delivery and any charge.",
+        "Share the payment method.",
+        "Note the order in a register or sheet.",
+        "Send a message when it is ready."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Writing orders down avoids missed and repeated deliveries during busy days."
+      }
+     ]
+    },
+    {
+     "h2": "What about festival and wedding season?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Prepare before the season. Update stock and photos, add a short banner with real offers and mention holiday timings on your Business Profile. Remove the offer when it ends."
+      }
+     ]
+    },
+    {
+     "h2": "How do you keep the website alive?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Give one person a small weekly task: remove sold out items, add new arrivals and check that the phone number and form work. Fifteen focused minutes is better than a large update once a year."
+      }
+     ]
+    },
+    {
+     "h2": "What is a simple three month plan?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Month",
+        "Focus",
+        "Check"
+       ],
+       "rows": [
+        [
+         "First",
+         "Business Profile and WhatsApp catalogue",
+         "Are details correct?"
+        ],
+        [
+         "Second",
+         "Small website and product photos",
+         "Are people enquiring?"
+        ],
+        [
+         "Third",
+         "Reviews, more products, delivery trial",
+         "What sells through enquiries?"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Add online payment only if the third month shows that customers want to order from a distance."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Can I manage without a website?",
+     "answer": "Yes at the start. A Business Profile and WhatsApp are a reasonable first step."
+    },
+    {
+     "question": "Do I need GST registration to have a website?",
+     "answer": "A website itself does not decide that. For selling and payment gateways, confirm the requirements with your accountant."
+    },
+    {
+     "question": "Which language should the website use?",
+     "answer": "Use the language your customers read. Marathi with common English product names works for many shops."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/industries/retail-shops",
+    "/blog/website-vs-google-business-profile"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/website-vs-google-business-profile",
+   "lang": "en",
+   "title": "Website vs Google Business Profile for Local Businesses",
+   "meta_description": "Do you need a website if you are on Google Maps? Compare both for businesses in Vaijapur and Chhatrapati Sambhajinagar.",
+   "h1": "Website or Google Business Profile: What Does a Local Business Need?",
+   "primary_keyword": "do I need a website if I have Google Business Profile",
+   "secondary_keywords": [
+    "website vs Google Maps listing",
+    "local business website Sambhajinagar",
+    "Google business listing Vaijapur"
+   ],
+   "answer_block": "A Google Business Profile helps nearby customers find you on Search and Maps. A website explains your services in detail and is under your control. Most local businesses in Vaijapur and Chhatrapati Sambhajinagar benefit from starting with the profile and adding a website as questions and services grow.",
+   "sections": [
+    {
+     "h2": "What does a Business Profile do well?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "It shows your name, location, timings, phone, photos and reviews at the moment someone is looking nearby. It is free to create and lets people call or get directions in one tap."
+      }
+     ]
+    },
+    {
+     "h2": "What can it not do?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You cannot design it freely, explain each service at length or build your own booking and order process on it. Google sets the rules, and a profile can be suspended if they are broken."
+      }
+     ]
+    },
+    {
+     "h2": "How do the two compare?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Point",
+        "Business Profile",
+        "Website"
+       ],
+       "rows": [
+        [
+         "Cost",
+         "Free",
+         "Development, domain and hosting"
+        ],
+        [
+         "Control",
+         "Limited by Google",
+         "Yours"
+        ],
+        [
+         "Detail",
+         "Short",
+         "As much as customers need"
+        ],
+        [
+         "Appears in",
+         "Maps and local results",
+         "Search results and shared links"
+        ],
+        [
+         "Forms and logins",
+         "Limited",
+         "Flexible"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which should a small business choose first?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Choose the profile first if customers visit you. Add a website when you keep answering the same questions, sell several services, take bookings or want to look credible to larger buyers."
+      }
+     ]
+    },
+    {
+     "h2": "How do the two work together?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Link the website from the profile. Use the same name, address and phone on both. Put detailed service pages on the website and fresh photos on the profile. Ask for reviews on the profile."
+      }
+     ]
+    },
+    {
+     "h2": "Who cannot create a profile?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A business that never meets customers in person is not eligible. One that travels to customers can list a service area and hide its address."
+      }
+     ]
+    },
+    {
+     "h2": "What does a clinic, class or manufacturer need?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A clinic needs both, since patients check maps and doctor details. A coaching class needs both, with course pages for admissions. A manufacturer selling to other companies depends more on the website, where specifications can be read."
+      }
+     ]
+    },
+    {
+     "h2": "What should you do this week?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Search your business name and see what appears.",
+        "Correct any wrong phone number or timing.",
+        "Add recent photos.",
+        "List the five questions customers ask most.",
+        "Use that list to plan your website pages."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do you set up the profile correctly?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Use your real business name, pick the category that describes what you are, and give an accurate address or service area. Complete Google's verification. Keep the login with the owner, even if someone else helps with updates."
+      }
+     ]
+    },
+    {
+     "h2": "What gets a profile into trouble?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Adding keywords or place names to the business name",
+        "Creating several profiles for one business",
+        "Using an address where you do not operate",
+        "Buying or writing fake reviews"
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Fix these before asking for more visibility."
+      }
+     ]
+    },
+    {
+     "h2": "How should you ask for reviews?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ask after a completed purchase or visit. Share the review link and let the customer write honestly. Do not offer a discount or gift in return. Reply politely, including to complaints, without revealing private details."
+      }
+     ]
+    },
+    {
+     "h2": "Which website pages add the most to a profile?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A page for each main service, a page answering price and process questions, a contact page with directions and a page showing real work. These give a visitor from Maps the detail a profile cannot hold."
+      }
+     ]
+    },
+    {
+     "h2": "What do different situations call for?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Business",
+        "Start with",
+        "Add next"
+       ],
+       "rows": [
+        [
+         "Single neighbourhood shop",
+         "Profile",
+         "Small catalogue"
+        ],
+        [
+         "Service provider who visits customers",
+         "Service area profile",
+         "Service pages"
+        ],
+        [
+         "Coaching class",
+         "Profile and course pages",
+         "Enquiry follow up list"
+        ],
+        [
+         "Supplier selling to companies",
+         "Website",
+         "Profile for directions"
+        ],
+        [
+         "Online only seller",
+         "Website or store",
+         "Not eligible for a profile"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do you measure which one works?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The profile reports calls, direction requests and website clicks. Website analytics and Search Console show which pages and searches bring visitors. Also ask callers how they found you and note the answer. After three months, put effort where real enquiries come from."
+      }
+     ]
+    },
+    {
+     "h2": "Where should money go first?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "If the profile is empty or wrong, fixing it costs time rather than money, so do it first. Spend on a website when you can name the job it has to do."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Is a social media page a replacement?",
+     "answer": "It helps reach, but you do not control the platform and older information is hard to find."
+    },
+    {
+     "question": "Will a website improve my Maps position?",
+     "answer": "It can support your profile with clear information. It does not guarantee a position."
+    },
+    {
+     "question": "Can I have one profile covering Vaijapur and Sambhajinagar?",
+     "answer": "One business location has one profile. A service-area business can list both places if it really serves them."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/blog/vaijapur-shop-online"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/manufacturer-website-waluj-midc",
+   "lang": "en",
+   "title": "Website for Manufacturers in Waluj, Shendra and Chikalthana",
+   "meta_description": "What a manufacturing website needs to win B2B enquiries in Sambhajinagar's industrial areas: specifications, capability and quote forms.",
+   "h1": "What Should a Manufacturer's Website in Sambhajinagar Include?",
+   "primary_keyword": "manufacturing company website Sambhajinagar",
+   "secondary_keywords": [
+    "website for Waluj MIDC company",
+    "industrial website developer Aurangabad",
+    "B2B website Shendra"
+   ],
+   "answer_block": "A manufacturer's website in Chhatrapati Sambhajinagar should state what you make, the materials and sizes you handle, your machines and capacity, quality certificates you actually hold and an easy quote request. Buyers use these facts to decide whether to contact a supplier.",
+   "sections": [
+    {
+     "h2": "Who reads an industrial website?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Purchase officers, design engineers and business owners. They are not looking for slogans. They want to know whether you can make their part, at what quality and whether you are reachable."
+      }
+     ]
+    },
+    {
+     "h2": "What should the home page say first?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "State the products or processes and your location in the first lines. A sentence such as machined components made in Waluj tells more than a claim about excellence."
+      }
+     ]
+    },
+    {
+     "h2": "How should product pages be written?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Give one page to each product family or process. Include materials, size range, tolerance, finishing, applications and standards. Add drawings or photographs you have the right to publish. Text that exists only inside a PDF is harder to read on a phone and harder to search."
+      }
+     ]
+    },
+    {
+     "h2": "Which capability details build trust?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Machine list with working range",
+        "Monthly capacity, if you can state it accurately",
+        "Inspection equipment and checks",
+        "Certificates with validity",
+        "Industries you supply"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How should the quote form work?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ask for name, company, phone, email, part description, quantity and an optional drawing upload. Send it to a monitored address and confirm receipt. Too many required fields reduce enquiries."
+      }
+     ]
+    },
+    {
+     "h2": "What about confidentiality?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Customer names, logos and part photos may be covered by agreements. Get written permission. Protect uploaded drawings with restricted access and decide how long you keep them."
+      }
+     ]
+    },
+    {
+     "h2": "How do buyers find such a site?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "They search by process, material, product and place. Use those terms naturally in page headings. Share product pages in emails and quotations so buyers can forward them inside their company."
+      }
+     ]
+    },
+    {
+     "h2": "What is a sensible first version?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Phase",
+        "Include"
+       ],
+       "rows": [
+        [
+         "First",
+         "Home, products, capability, quality, contact and quote form"
+        ],
+        [
+         "Next",
+         "More product pages, brochure, photos"
+        ],
+        [
+         "Later",
+         "Customer login, order status, enquiry dashboard"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which errors are common?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Outdated phone numbers, stock photos of factories that are not yours, certificates that have expired and forms that nobody checks. Review the site every quarter."
+      }
+     ]
+    },
+    {
+     "h2": "What should the capability page look like?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Use tables. List each machine or process with its working range and the materials handled. A buyer can scan a table in seconds, while a long paragraph hides the numbers."
+      }
+     ]
+    },
+    {
+     "h2": "How should quality information be presented?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Describe what is checked, at which stage and with what equipment. Show only certificates that are current, with their scope. If a certification is in progress, do not present it as held."
+      }
+     ]
+    },
+    {
+     "h2": "What makes a useful sample product page?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Product or process name as the heading",
+        "Short description of the application",
+        "Specification table",
+        "Photos you may publish",
+        "Related industries",
+        "Quote button with the product name already filled"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How should search terms be chosen?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ask your sales team what words buyers use in enquiries. Use those names, including the material and process. Add the location where it is natural, such as in the introduction and contact page. Do not create copies of one page for every industrial area."
+      }
+     ]
+    },
+    {
+     "h2": "How do you handle enquiries?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Name an owner for the inbox and set a reply time. Record source, product and status. After a few months you will see which products attract interest and which pages need more detail."
+      }
+     ]
+    },
+    {
+     "h2": "What security basics matter?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "HTTPS on every page",
+        "Limits on upload type and size",
+        "Spam protection on forms",
+        "Restricted access to submitted drawings",
+        "Regular software updates and backups"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What should you collect before the project?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Company profile, product list, machine list, certificates, permitted photos, contact details and two sample enquiries. With these ready, the first version can be scoped accurately."
+      }
+     ]
+    },
+    {
+     "h2": "How does the site support your sales visits?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Send the relevant product page before a meeting and include the address in quotations and email signatures. The website then backs up what your team says instead of sitting unused."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Do small units need this?",
+     "answer": "A compact site with products, capability and contact is enough to begin."
+    },
+    {
+     "question": "Should prices be listed?",
+     "answer": "Most made to order parts need a quote, so a clear request form works better."
+    },
+    {
+     "question": "Should the brochure replace product pages?",
+     "answer": "No. Offer the brochure as a download and keep the main facts as page text."
+    }
+   ],
+   "internal_links": [
+    "/industries/manufacturers",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/clinic-website-checklist",
+   "lang": "en",
+   "title": "Clinic Website Checklist for Vaijapur and Sambhajinagar",
+   "meta_description": "A checklist for doctors: what a clinic website needs, how appointment requests should work and how to protect patient information.",
+   "h1": "Clinic Website Checklist for Doctors in Vaijapur and Sambhajinagar",
+   "primary_keyword": "clinic website design Sambhajinagar",
+   "secondary_keywords": [
+    "doctor website Vaijapur",
+    "hospital website checklist"
+   ],
+   "answer_block": "A clinic website needs doctor names and qualifications, treatments offered, timings, address, phone, directions and a simple appointment request. It should load quickly on a phone, be easy to read in the patient's language and collect no more personal information than necessary.",
+   "sections": [
+    {
+     "h2": "What do patients look for first?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Timings, location, phone number and whether the right doctor is available. Put these at the top of the home page and repeat them on the contact page."
+      }
+     ]
+    },
+    {
+     "h2": "What belongs on a doctor profile?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Name, registered qualifications, areas of practice, experience stated accurately, languages spoken and consultation hours. Use a real photograph."
+      }
+     ]
+    },
+    {
+     "h2": "How should treatment pages be written?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Describe the service in plain words, who it is for, what happens at a visit and when to seek urgent care. A doctor should review every medical statement. Do not copy text from other sites and do not promise outcomes."
+      }
+     ]
+    },
+    {
+     "h2": "How should appointment requests work?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Patient enters name, phone and preferred time.",
+        "The form says clearly that the slot is not yet confirmed.",
+        "Staff call or message to confirm.",
+        "Emergency cases are told to call or go directly."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do you protect patient information?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ask only for what is needed. Use HTTPS, limit who can see submissions and state why details are collected. Do not ask for reports or history in an open contact form."
+      }
+     ]
+    },
+    {
+     "h2": "Which features can wait?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Online consultation, report downloads and patient logins need more security and daily management. Add them when the clinic is ready to run them."
+      }
+     ]
+    },
+    {
+     "h2": "What keeps the information correct?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Item",
+        "Review"
+       ],
+       "rows": [
+        [
+         "Timings and holidays",
+         "Whenever they change"
+        ],
+        [
+         "Doctor list",
+         "Monthly"
+        ],
+        [
+         "Treatment pages",
+         "Every six months"
+        ],
+        [
+         "Form delivery",
+         "Monthly test"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How does the website connect with Google Maps?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Link it from your verified Business Profile and keep name, address and phone identical. Do not offer rewards for reviews."
+      }
+     ]
+    },
+    {
+     "h2": "How should the home page be laid out?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "From top to bottom: clinic name and speciality, doctor, timings, call and directions buttons, main treatments, appointment request and address. Avoid sliders and long welcome messages that push these down."
+      }
+     ]
+    },
+    {
+     "h2": "What makes the site easy to use for older patients?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Large readable text with strong contrast",
+        "Buttons big enough to tap",
+        "Simple menu words",
+        "Marathi option where useful",
+        "No pop ups covering the phone number"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Which questions should the clinic answer?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Is an appointment needed? What should a patient bring? Which payment methods are accepted? Is there parking or ground floor access? Which insurance or schemes are accepted, if any? Answer only what is accurate today."
+      }
+     ]
+    },
+    {
+     "h2": "How does a clinic website get found?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Use clear page names for the speciality and location, keep the Business Profile verified and matching, and publish a small number of doctor reviewed explanations of common concerns. Generic health articles copied from elsewhere add little."
+      }
+     ]
+    },
+    {
+     "h2": "What should be tested before launch?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Phone and map buttons",
+        "Appointment request delivery and confirmation message",
+        "Names, qualifications and timings",
+        "Mobile layout in both languages",
+        "Privacy notice and HTTPS"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Who should own the accounts?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The clinic or doctor should own the domain, hosting and Business Profile. Staff and developers can have their own access, which should be removed when they leave."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Is Marathi content useful for a clinic?",
+     "answer": "Yes when patients and families read Marathi. Get the medical wording checked."
+    },
+    {
+     "question": "Can testimonials be published?",
+     "answer": "Check the rules that apply to your registration and obtain patient consent before considering it."
+    },
+    {
+     "question": "How many pages does a small clinic need?",
+     "answer": "Home, doctor, treatments, appointment and contact are a practical start."
+    }
+   ],
+   "internal_links": [
+    "/industries/hospitals-clinics",
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/coaching-class-admission-website",
+   "lang": "en",
+   "title": "Coaching Class Website That Gets Admission Enquiries",
+   "meta_description": "How coaching classes in Sambhajinagar and Vaijapur can structure courses, results, forms and follow up to collect admission enquiries.",
+   "h1": "How Can a Coaching Class Website Bring Admission Enquiries?",
+   "primary_keyword": "coaching class website Sambhajinagar",
+   "secondary_keywords": [
+    "classes website Vaijapur",
+    "admission enquiry website"
+   ],
+   "answer_block": "A coaching website brings enquiries when each course has a clear page showing who it is for, batch timings, faculty, admission steps and a short enquiry form. Honest results and fast follow up matter more than decoration.",
+   "sections": [
+    {
+     "h2": "What do parents want to know?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Which class or exam you prepare for, who teaches, when batches run, how far it is, what it costs or how to ask, and what results you can show."
+      }
+     ]
+    },
+    {
+     "h2": "How should course pages be arranged?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "One page per course. Start with who should join, then syllabus outline, timings, duration, faculty and admission steps. A single long list of every course makes parents search for their own."
+      }
+     ]
+    },
+    {
+     "h2": "How should results be shown?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "State the exam and year, use names and photos only with consent and do not count students who did not study with you. Keep proof ready."
+      }
+     ]
+    },
+    {
+     "h2": "What makes a good enquiry form?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Student name, class, course, phone and preferred call time are enough. Confirm on screen that the enquiry was received."
+      }
+     ]
+    },
+    {
+     "h2": "What happens after an enquiry?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Assign a person, call within a working day and note the status. A simple list with new, contacted, visited and admitted shows where families drop off."
+      }
+     ]
+    },
+    {
+     "h2": "When should you publish admission pages?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Well before the season, so search engines can index them and parents can share them. Update dates every year instead of creating a new page each time."
+      }
+     ]
+    },
+    {
+     "h2": "Which content earns visits through the year?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Exam date and syllabus explainers with official links",
+        "Study planning guides written by your teachers",
+        "Batch announcements",
+        "Answers to parents' common questions"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What should be avoided?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Avoid",
+        "Reason"
+       ],
+       "rows": [
+        [
+         "Guaranteed marks or selection",
+         "Cannot be promised"
+        ],
+        [
+         "Old notices on the home page",
+         "Looks closed or careless"
+        ],
+        [
+         "Image only text",
+         "Hard to read and search"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How should the home page guide a parent?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Show the classes and exams you teach, the area you are in and an enquiry button in the first screen. Then link each course. Keep banners few and current."
+      }
+     ]
+    },
+    {
+     "h2": "How should faculty be introduced?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Name, subject, qualification and teaching experience stated accurately, with a real photo. Parents choose teachers as much as buildings."
+      }
+     ]
+    },
+    {
+     "h2": "What should the admission process page say?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "How to enquire",
+        "Whether a demo lecture is available",
+        "Documents needed",
+        "Fee payment stages and refund terms",
+        "Batch start dates"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do you reach parents in Vaijapur and Sambhajinagar?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Vaijapur families may care about travel time from nearby villages, so give directions and batch end times. In Sambhajinagar, mention the actual area and landmarks of your centre. If you have branches in both, give each a page with its own timings, staff and address."
+      }
+     ]
+    },
+    {
+     "h2": "How do you measure the season?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Count enquiries by course and source, demo lectures attended and admissions. Review after the season and improve the pages for courses that drew interest but few admissions."
+      }
+     ]
+    },
+    {
+     "h2": "What keeps student information safe?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Collect only what the enquiry needs, limit who can see the list and do not publish phone numbers. Take parental consent before showing photos of minors."
+      }
+     ]
+    },
+    {
+     "h2": "What should be ready before building?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Course list, timings, faculty details, proven results with consent, campus photos and the person who will call back enquiries."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Do we need a student login?",
+     "answer": "Only if you will upload tests, attendance or material regularly."
+    },
+    {
+     "question": "Can we collect fees online?",
+     "answer": "Yes, with a gateway verified in the institute's name and clear refund terms."
+    },
+    {
+     "question": "Should fees be shown on the website?",
+     "answer": "Show them if they are fixed and you can keep them updated. Otherwise explain how to get the fee details."
+    }
+   ],
+   "internal_links": [
+    "/industries/schools-coaching",
+    "/website-developer-vaijapur",
+    "/website-developer-chhatrapati-sambhajinagar"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/ecommerce-website-sambhajinagar",
+   "lang": "en",
+   "title": "Ecommerce Website in Sambhajinagar: A Planning Guide",
+   "meta_description": "Plan an online store in Chhatrapati Sambhajinagar: Shopify or custom, payments, delivery areas, returns and launch checks.",
+   "h1": "How to Plan an Ecommerce Website in Chhatrapati Sambhajinagar",
+   "primary_keyword": "ecommerce website developer in Sambhajinagar",
+   "secondary_keywords": [
+    "online store Aurangabad",
+    "Shopify developer Sambhajinagar"
+   ],
+   "answer_block": "Plan an online store by fixing your product list, delivery area, payment methods, return terms and the person who handles orders before choosing technology. Shopify suits most standard stores, while a custom build suits businesses with unusual pricing, booking or workflow needs.",
+   "sections": [
+    {
+     "h2": "Are you ready to sell online?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Check that you have stock you can track, photos, packing, a delivery method and someone to answer customers. A store without these creates complaints."
+      }
+     ]
+    },
+    {
+     "h2": "Shopify or custom development?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Point",
+        "Shopify",
+        "Custom build"
+       ],
+       "rows": [
+        [
+         "Start",
+         "Faster",
+         "Slower"
+        ],
+        [
+         "Recurring cost",
+         "Subscription and app charges",
+         "Hosting and maintenance"
+        ],
+        [
+         "Flexibility",
+         "Within the platform and apps",
+         "Built to your process"
+        ],
+        [
+         "Fit",
+         "Standard retail",
+         "Special workflows"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If Shopify lacks one feature, a custom app can sometimes add it without rebuilding the store."
+      }
+     ]
+    },
+    {
+     "h2": "What should a product page contain?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A plain name, several real photos, price, size or variant, stock status, delivery time and return rules. For clothing, a clear size guide reduces wrong orders."
+      }
+     ]
+    },
+    {
+     "h2": "How do payments work?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A gateway needs business verification and charges fees. Decide whether to offer cash on delivery, knowing that refused parcels cost money."
+      }
+     ]
+    },
+    {
+     "h2": "How should you set delivery areas?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Start where you can deliver reliably, such as selected parts of Sambhajinagar, or pickup for Vaijapur customers. Show charges before checkout and expand later."
+      }
+     ]
+    },
+    {
+     "h2": "Which pages are required besides products?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Contact with a real phone number",
+        "Shipping terms",
+        "Return and refund terms",
+        "Privacy policy",
+        "Terms of sale"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What should be tested before launch?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Place a real small order.",
+        "Check payment success and failure.",
+        "Confirm order messages to you and the customer.",
+        "Process a refund.",
+        "Use the whole flow on a phone."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "How do you get the first orders?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tell existing customers, add links to WhatsApp and bills, keep your Business Profile current and watch which products people view. Spend on advertising only after checkout works smoothly."
+      }
+     ]
+    },
+    {
+     "h2": "How do you prepare the product list?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Make a sheet with name, category, price, variants, stock, weight and photo file name. Clean data speeds up any platform and makes later moves easier."
+      }
+     ]
+    },
+    {
+     "h2": "How does the order process work behind the screen?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Order arrives and payment status is checked.",
+        "Stock is confirmed.",
+        "Invoice is prepared and parcel packed.",
+        "Delivery is assigned.",
+        "Customer is informed.",
+        "Returns and refunds are recorded."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Decide who does each step before launch."
+      }
+     ]
+    },
+    {
+     "h2": "What should you budget for?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Development, platform or hosting charges, gateway fees, delivery, packing, returns, photography and promotion. A store can be cheap to build and costly to run, so add these up first."
+      }
+     ]
+    },
+    {
+     "h2": "Which features can wait?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Loyalty points, mobile apps and complex recommendations can follow. Search, filters, a clear cart and reliable checkout matter first."
+      }
+     ]
+    },
+    {
+     "h2": "How can the store be found in search?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Write your own product descriptions, give categories clear names, keep one address per product and add location information on contact and delivery pages. Copying a supplier's text gives buyers nothing new."
+      }
+     ]
+    },
+    {
+     "h2": "How do you build trust with first time buyers?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Show a real address or pickup point, a working phone number, clear delivery times and honest reviews from actual buyers. Answer questions quickly."
+      }
+     ]
+    },
+    {
+     "h2": "What should you review each month?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Orders, abandoned checkouts, returns, out of stock items and the questions customers ask. Each points to a specific fix."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "Can a store start with a few products?",
+     "answer": "Yes. A small, accurate catalogue is easier to manage."
+    },
+    {
+     "question": "Who handles GST and invoicing?",
+     "answer": "Confirm with your accountant and build the invoice format to match."
+    },
+    {
+     "question": "Can I sell on marketplaces and my own store together?",
+     "answer": "Yes, if stock is tracked so the same item is not sold twice."
+    }
+   ],
+   "internal_links": [
+    "/industries/retail-shops",
+    "/website-developer-chhatrapati-sambhajinagar",
+    "/freelance-web-developer"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  },
+  {
+   "type": "blog",
+   "slug": "/blog/vaijapur-vyavsay-website",
+   "lang": "mr",
+   "title": "वैजापूरमधील व्यवसायासाठी वेबसाइट: संपूर्ण माहिती",
+   "meta_description": "वैजापूरमधील दुकान, क्लास, दवाखाना आणि कृषी सेवा केंद्रासाठी वेबसाइट का, त्यात काय असावे आणि कशी सुरुवात करावी.",
+   "h1": "वैजापूरमधील व्यवसायासाठी वेबसाइट कशी बनवावी?",
+   "primary_keyword": "वैजापूर वेबसाइट डेव्हलपर",
+   "secondary_keywords": [
+    "वैजापूर वेबसाइट बनवणे",
+    "दुकानासाठी वेबसाइट"
+   ],
+   "answer_block": "वेबसाइटमुळे ग्राहकांना तुमच्या व्यवसायाचा पत्ता, वेळ, सेवा आणि संपर्क क्रमांक एका ठिकाणी मिळतो. सुरुवातीला थोड्या पानांची, मोबाईलवर नीट दिसणारी आणि कॉल व व्हॉट्सअॅप बटण असलेली साधी वेबसाइट पुरेशी असते.",
+   "sections": [
+    {
+     "h2": "वेबसाइट कोणाला उपयोगी पडते?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "कपडे, फर्निचर आणि इलेक्ट्रॉनिक्स दुकाने, दवाखाने, कोचिंग क्लासेस, कृषी सेवा केंद्रे, हॉटेल आणि मंगल कार्यालये. ज्यांच्याकडे ग्राहक आधी चौकशी करून येतात, त्यांना याचा जास्त फायदा होऊ शकतो."
+      }
+     ]
+    },
+    {
+     "h2": "वेबसाइटवर काय असावे?",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "व्यवसायाचे खरे नाव, पत्ता आणि फोन नंबर",
+        "कामाची वेळ",
+        "वस्तू किंवा सेवांची यादी",
+        "स्वतःचे फोटो",
+        "कॉल, व्हॉट्सअॅप आणि नकाशा बटण"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "सुरुवात कशी करावी?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "Google Business Profile तयार करा.",
+        "ग्राहक वारंवार विचारतात ते प्रश्न लिहून ठेवा.",
+        "वेबसाइटवर कोणती पाने हवीत ते ठरवा.",
+        "काम आणि किंमत लेखी स्वरूपात घ्या.",
+        "मोबाईलवर तपासूनच वेबसाइट सुरू करा."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "खर्च कशावर अवलंबून असतो?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "पानांची संख्या, ऑनलाइन पेमेंट किंवा लॉगिनसारख्या सुविधा, मजकूर आणि फोटो कोण तयार करणार, आणि नंतरची देखभाल. डोमेन आणि होस्टिंगचा खर्च साधारणपणे पुन्हा भरावा लागतो."
+      }
+     ]
+    },
+    {
+     "h2": "कोणती काळजी घ्यावी?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "डोमेन तुमच्या नावावर घ्या. लॉगिन माहिती स्वतःकडे ठेवा. Google वर पहिला क्रमांक मिळवून देण्याची हमी देणाऱ्यांपासून सावध राहा."
+      }
+     ]
+    },
+    {
+     "h2": "वेबसाइट सुरू झाल्यावर काय करावे?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "बिलावर आणि बोर्डवर वेबसाइटचा पत्ता छापा, ग्राहकांना लिंक पाठवा, माहिती वेळेवर बदला आणि खऱ्या ग्राहकांना अभिप्राय देण्याची विनंती करा."
+      }
+     ]
+    },
+    {
+     "h2": "कोणत्या व्यवसायाला कोणती सुविधा हवी?",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "व्यवसाय",
+        "उपयोगी सुविधा"
+       ],
+       "rows": [
+        [
+         "कपडे किंवा फर्निचर दुकान",
+         "वस्तूंचे फोटो आणि व्हॉट्सअॅप चौकशी"
+        ],
+        [
+         "दवाखाना",
+         "डॉक्टरांची माहिती, वेळ आणि अपॉइंटमेंट विनंती"
+        ],
+        [
+         "कोचिंग क्लास",
+         "कोर्स, बॅच वेळ आणि प्रवेश चौकशी"
+        ],
+        [
+         "कृषी सेवा केंद्र",
+         "उत्पादनांची यादी आणि कॉल बटण"
+        ],
+        [
+         "हॉटेल किंवा मंगल कार्यालय",
+         "फोटो, पॅकेज आणि बुकिंग चौकशी"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "वेबसाइट बनवण्यापूर्वी कोणती माहिती तयार ठेवावी?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "व्यवसायाचे नाव, पत्ता, फोन नंबर, वेळ, सेवा किंवा वस्तूंची यादी, स्वतःचे फोटो आणि लोगो असल्यास तो. ग्राहक वारंवार विचारणारे पाच प्रश्नही लिहून ठेवा."
+      }
+     ]
+    },
+    {
+     "h2": "डेव्हलपरला कोणते प्रश्न विचारावेत?",
+     "blocks": [
+      {
+       "type": "ol",
+       "items": [
+        "तुम्ही बनवलेली चालू वेबसाइट दाखवू शकता का?",
+        "डोमेन कोणाच्या नावावर असेल?",
+        "एकूण खर्च आणि दरवर्षीचा खर्च किती?",
+        "काम किती टप्प्यांत होईल?",
+        "वेबसाइट सुरू झाल्यावर बदल कसे करून मिळतील?"
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "ग्राहकांना वेबसाइट कशी सापडते?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "पानांवर व्यवसायाचा प्रकार आणि ठिकाण स्पष्ट लिहा. Google Business Profile वर वेबसाइटची लिंक द्या. दोन्ही ठिकाणी नाव, पत्ता आणि फोन नंबर सारखाच ठेवा. निकाल लगेच दिसतीलच असे नाही."
+      }
+     ]
+    },
+    {
+     "h2": "कोणत्या चुका टाळाव्यात?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "इतरांचे फोटो वापरणे, जुनी किंमत तशीच ठेवणे, फोन नंबर न तपासणे आणि चौकशीला उत्तर देण्यासाठी कोणीही न ठेवणे."
+      }
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "question": "वेबसाइट मराठीत होऊ शकते का?",
+     "answer": "होय. मराठी, इंग्रजी किंवा दोन्ही भाषांत वेबसाइट करता येते."
+    },
+    {
+     "question": "फक्त व्हॉट्सअॅप पुरेसे नाही का?",
+     "answer": "सुरुवातीला उपयोगी आहे, पण वेबसाइटवर सर्व माहिती व्यवस्थित आणि कायमस्वरूपी ठेवता येते."
+    }
+   ],
+   "internal_links": [
+    "/website-developer-vaijapur",
+    "/blog/vaijapur-shop-online",
+    "/freelance-web-developer"
+   ],
+   "cta": {
+    "heading": "Discuss your website requirement",
+    "text": "Send your business name, what you sell and what you want the website to do. I will reply with questions and a quote.",
+    "actions": [
+     "call",
+     "whatsapp",
+     "contact_form"
+    ]
+   }
+  }
+ ]
+}

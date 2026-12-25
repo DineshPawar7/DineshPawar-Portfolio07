@@ -2,9 +2,19 @@ import { Metadata } from 'next';
 import { Testimonials } from '../../components/Testimonials';
 
 export const metadata: Metadata = {
-  title: 'Testimonials | Dinesh Pawar - Full Stack Developer',
-  description: 'Read client testimonials and reviews for Dinesh Pawar, Full Stack Web Developer. See what clients say about his work.',
-  keywords: 'Dinesh Pawar testimonials, Client reviews, Web developer reviews, Full Stack Developer testimonials',
+  title: 'Testimonials | Dinesh Pawar, Freelance Web Developer',
+  description:
+    'Client reviews for Dinesh Pawar, freelance full stack web developer. Read what clients say about websites, web apps and Shopify apps, with the project each review relates to.',
+  alternates: { canonical: '/testimonials' },
+  openGraph: {
+    type: 'website',
+    url: '/testimonials',
+    siteName: 'Dinesh Pawar',
+    title: 'Testimonials | Dinesh Pawar, Freelance Web Developer',
+    description:
+      'Client reviews for Dinesh Pawar, freelance full stack web developer, with the project each review relates to.',
+    images: ['/og-image.jpg'],
+  },
 };
 
 export default function TestimonialsPage() {

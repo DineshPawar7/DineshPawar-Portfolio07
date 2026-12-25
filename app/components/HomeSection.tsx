@@ -28,7 +28,7 @@ export const HomeSection = () => {
         className="max-w-5xl"
       >
         <span className="text-primary font-medium tracking-widest uppercase text-sm mb-4 block">
-          Available for hire
+          Portfolio &amp; open for freelance work
         </span>
 
         <h1 className="text-[clamp(2.8rem,10vw,5.5rem)] font-extrabold leading-[1.1] mb-4 tracking-tight">
@@ -40,11 +40,12 @@ export const HomeSection = () => {
 
         <p className="max-w-2xl text-gray-400 font-light mt-6 text-[clamp(1rem,2vw,1.25rem)] leading-relaxed">
           Full-Stack Web Developer &amp;
-          <span className="text-white font-medium"> SaaS Builder </span>
-          focused on building scalable digital products. I turn complex ideas
-          into simple, efficient, and impactful solutions that drive real growth.
+          <span className="text-white font-medium"> SaaS Builder </span> focused on
+          building scalable digital products. I turn complex ideas into simple, efficient,
+          and impactful solutions that drive real growth.
         </p>
 
+      
         {/* Action Buttons */}
         <div className="flex flex-wrap gap-5 items-center mt-10">
           <motion.button
@@ -62,7 +63,7 @@ export const HomeSection = () => {
             onClick={handleFiverrClick}
             className="flex items-center gap-2 px-6 py-4 text-white font-semibold hover:text-primary transition-colors group"
           >
-            Hire From Fiverr
+            Hire as Freelancer
             <TbArrowRightCircle className="text-2xl group-hover:translate-x-1 group-hover:-rotate-45 transition-transform" />
           </motion.button>
         </div>

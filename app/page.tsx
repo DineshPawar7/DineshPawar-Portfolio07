@@ -28,7 +28,7 @@ export default function Home() {
         <SkillsAndTools />
         <GithubCalendar />
         <YouTube />
-        <LocalSearchCta />
+        {/* <LocalSearchCta /> */}
         <Contact />
       </div>
     </>

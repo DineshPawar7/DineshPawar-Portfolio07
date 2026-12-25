@@ -11,23 +11,10 @@ import { motion } from 'framer-motion';
 
 const primaryItems = [
   { path: '/', icon: AiOutlineHome, label: 'Home' },
-  { path: '/freelance-web-developer', icon: MdWorkOutline, label: 'Freelance' },
+  { path: '/freelancer', icon: MdWorkOutline, label: 'Freelance' },
   { path: '/projects', icon: IoFolderOpenOutline, label: 'Projects' },
   { path: '/skills', icon: RiBrainLine, label: 'Skills' },
   { path: '/contact', icon: AiOutlineMail, label: 'Contact' },
-];
-
-const localAreas = [
-  {
-    label: 'Vaijapur',
-    href: '/website-developer-vaijapur',
-  },
-  {
-    label: 'Chhatrapati Sambhajinagar',
-    href: '/website-developer-chhatrapati-sambhajinagar',
-  },
-  { label: 'Industries', href: '/industries' },
-  { label: 'Blog', href: '/blog' },
 ];
 
 export const Header = () => {
@@ -63,34 +50,6 @@ export const Header = () => {
             </Link>
           );
         })}
-
-        <div className="relative group shrink-0">
-          <button
-            type="button"
-            className="p-2 md:p-3 rounded-full text-white/60 hover:text-white hover:bg-white/10 transition-all duration-300"
-            aria-label="Website developer by city"
-          >
-            <AiOutlineMail className="text-lg md:text-xl" />
-          </button>
-          <div className="absolute right-0 top-full mt-2 w-60 rounded-2xl bg-[#1a1a1a] border border-white/10 p-2 shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
-            {localAreas.map((area) => {
-              const isActive = pathname === area.href;
-              return (
-                <Link
-                  key={area.href}
-                  href={area.href}
-                  className={`block rounded-xl px-4 py-2 text-sm transition-colors ${
-                    isActive
-                      ? 'bg-primary text-black'
-                      : 'text-gray-300 hover:bg-white/10 hover:text-white'
-                  }`}
-                >
-                  {area.label}
-                </Link>
-              );
-            })}
-          </div>
-        </div>
 
         <Link
           href="/education"

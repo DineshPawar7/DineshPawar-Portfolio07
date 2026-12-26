@@ -5,13 +5,13 @@ import { motion } from 'framer-motion';
 
 export const GithubCalendar = () => {
   return (
-    <div className="px-2 w-full mx-auto">
-      <motion.h2
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="text-[clamp(2.2rem,8vw,60px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left uppercase"
-      >
+    <div className="mx-auto w-full">
+    <motion.h2
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  className="mb-7 text-left text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl md:mb-9 lg:text-4xl"
+>
         Github <span className="text-primary">Contributions</span>
       </motion.h2>
 
@@ -20,7 +20,7 @@ export const GithubCalendar = () => {
         whileInView={{ opacity: 1, scale: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
-        className="w-full bg-[#1a1a1a] border border-white/10 p-2 md:p-4 rounded-lg md:rounded-3xl hover:border-primary/30 transition-all duration-500"
+        className="w-full rounded-2xl border border-white/10 bg-[#1a1a1a] p-3 transition-all duration-500 hover:border-primary/30 sm:rounded-3xl sm:p-4"
       >
         <div className="relative w-full aspect-[2.5/1] min-h-[100px]">
           <img

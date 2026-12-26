@@ -1,16 +1,19 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
 import {
   FaInstagram,
   FaLinkedin,
   FaEnvelope,
   FaGithub,
+  FaPhoneAlt,
+  FaMapMarkerAlt,
 } from 'react-icons/fa';
 import { AiOutlineYoutube } from 'react-icons/ai';
+import { IoChevronDown } from 'react-icons/io5';
 
 const socials = [
   {
@@ -108,6 +111,98 @@ export const Card = () => {
         <div className="absolute -bottom-10 -right-10 w-24 h-24 bg-white/5 rounded-full blur-2xl" />
       </motion.article>
     </div>
+  );
+};
+
+export const MobileProfileCard = () => {
+  const [isExpanded, setIsExpanded] = useState(false);
+
+  return (
+    <article className="overflow-hidden rounded-2xl border border-white/10 bg-[#1a1a1a] p-3 shadow-xl">
+      <div className="flex items-center gap-3">
+        <Image
+          src="https://avatars.githubusercontent.com/u/175672643?v=4"
+          alt="Dinesh Pawar"
+          width={64}
+          height={64}
+          priority
+          className="h-16 w-16 rounded-2xl border border-white/5 object-cover"
+        />
+        <div className="min-w-0 flex-1">
+          <h2 className="truncate text-base font-bold text-white">Dinesh Pawar</h2>
+          <p className="mt-1 inline-flex rounded-full bg-white/5 px-2.5 py-1 text-xs text-white/70">
+            Full Stack Web Developer
+          </p>
+        </div>
+        <button
+          type="button"
+          aria-label={isExpanded ? 'Collapse profile details' : 'Expand profile details'}
+          aria-expanded={isExpanded}
+          aria-controls={isExpanded ? 'mobile-profile-details' : undefined}
+          onClick={() => setIsExpanded((expanded) => !expanded)}
+          className="flex h-9 w-9 shrink-0 items-center justify-center self-start rounded-xl border border-white/10 bg-white/5 text-primary transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+        >
+          <IoChevronDown
+            className={`transition-transform duration-300 ${isExpanded ? 'rotate-180' : ''}`}
+          />
+        </button>
+      </div>
+
+      <AnimatePresence initial={false}>
+        {isExpanded && (
+          <motion.div
+            id="mobile-profile-details"
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.25 }}
+            className="overflow-hidden"
+          >
+            <div className="mt-4 space-y-4 border-t border-white/10 pt-4">
+              <a
+                href="mailto:dinesh.pawarr77@gmail.com"
+                className="flex items-center gap-3 text-sm text-white/85"
+              >
+                <FaEnvelope className="shrink-0 text-primary" />
+                <span className="break-all">dinesh.pawarr77@gmail.com</span>
+              </a>
+              <a
+                href="tel:+918446862383"
+                className="flex items-center gap-3 text-sm text-white/85"
+              >
+                <FaPhoneAlt className="shrink-0 text-primary" />
+                <span>+91 8446862383</span>
+              </a>
+              <div className="flex items-center gap-3 text-sm text-white/85">
+                <FaMapMarkerAlt className="shrink-0 text-primary" />
+                <span>Vaijapur, Maharashtra, India</span>
+              </div>
+
+              <div className="flex items-center gap-5 border-t border-white/10 pt-4">
+                {socials.map((item) => (
+                  <a
+                    key={item.label}
+                    href={item.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={item.label}
+                    className="text-lg text-white/50 transition-colors hover:text-primary"
+                  >
+                    {item.icon}
+                  </a>
+                ))}
+                <Link
+                  href="/contact"
+                  className="ml-auto rounded-full bg-primary px-4 py-2 text-xs font-bold text-black transition-colors hover:bg-white"
+                >
+                  Let&apos;s Connect
+                </Link>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </article>
   );
 };
 

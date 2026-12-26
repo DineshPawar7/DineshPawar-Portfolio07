@@ -41,13 +41,13 @@ const itemVariants = {
 
 export const Education = () => {
   return (
-    <div className="px-2 mx-auto">
-      <motion.h2
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="text-[clamp(2.2rem,8vw,60px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left uppercase"
-      >
+    <div className="mx-auto w-full">
+       <motion.h2
+     initial={{ opacity: 0, y: 20 }}
+     whileInView={{ opacity: 1, y: 0 }}
+     viewport={{ once: true }}
+     className="mb-7 text-left text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl md:mb-9 lg:text-4xl"
+   >
         Educational <span className="text-primary">Background</span>
       </motion.h2>
 
@@ -80,7 +80,7 @@ const EducationCard = ({
   return (
     <motion.div
       variants={itemVariants}
-      className="group relative w-full bg-[#1a1a1a] border border-white/10 p-6 md:p-8 rounded-3xl transition-all duration-500 hover:bg-primary overflow-hidden flex flex-col justify-between"
+      className="group relative flex w-full flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-[#1a1a1a] p-5 transition-all duration-500 hover:bg-primary sm:p-6 md:p-8"
     >
       {/* Arrow */}
       <div className="absolute top-6 right-6 w-10 h-10 bg-primary group-hover:bg-black rounded-full flex items-center justify-center transition-all duration-500">
@@ -89,11 +89,11 @@ const EducationCard = ({
 
       {/* Content */}
       <div>
-        <h3 className="text-[clamp(1.1rem,3vw,22px)] font-semibold text-white group-hover:text-black transition-colors duration-500 pr-10">
+        <h3 className="pr-10 text-lg font-semibold text-white transition-colors duration-500 group-hover:text-black sm:text-xl">
           {title}
         </h3>
 
-        <h4 className="text-primary font-medium text-base mt-2 group-hover:text-black/80 transition-colors duration-500">
+        <h4 className="mt-2 text-base font-medium text-primary transition-colors duration-500 group-hover:text-black/80">
           {institution}
         </h4>
 

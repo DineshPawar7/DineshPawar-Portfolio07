@@ -49,25 +49,25 @@ export const Contact = () => {
   };
 
   return (
-    <section id="contact" className="px-2 w-full mx-auto">
-      <motion.h2
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="text-[clamp(2.2rem,8vw,60px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left uppercase"
-      >
+    <section id="contact" className="mx-auto w-full">
+    <motion.h2
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  className="mb-7 text-left text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl md:mb-9 lg:text-4xl"
+>
         Contact <span className="text-primary">Me</span>
       </motion.h2>
 
-      <div className="flex flex-col lg:flex-row gap-12 items-start">
+      <div className="flex flex-col items-start gap-6 lg:flex-row lg:gap-8">
         {/* Left Side: Contact Info */}
         <motion.div
           initial={{ opacity: 0, x: -30 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          className="w-full lg:w-1/3 space-y-6"
+          className="w-full space-y-4 lg:flex-1 lg:space-y-6"
         >
-          <div className="bg-[#1a1a1a] border border-white/10 p-6 rounded-3xl transition-all duration-500 hover:border-primary/40">
+          <div className="rounded-3xl border border-white/10 bg-[#1a1a1a] p-5 transition-all duration-500 hover:border-primary/40 sm:p-6">
             <h3 className="text-primary font-semibold text-lg mb-2">
               Let&#39;s Talk
             </h3>
@@ -76,13 +76,13 @@ export const Contact = () => {
               open.
             </p>
           </div>
-          <div className="bg-[#1a1a1a] border border-white/10 p-6 rounded-3xl transition-all duration-500 hover:border-primary/40">
+          <div className="rounded-3xl border border-white/10 bg-[#1a1a1a] p-5 transition-all duration-500 hover:border-primary/40 sm:p-6">
             <h3 className="text-primary font-semibold text-lg mb-2">Email</h3>
             <p className="text-white/90 break-all font-medium">
               dinesh.pawarr77@gmail.com
             </p>
           </div>
-          <div className="bg-[#1a1a1a] border border-white/10 p-6 rounded-3xl transition-all duration-500 hover:border-primary/40">
+          <div className="rounded-3xl border border-white/10 bg-[#1a1a1a] p-5 transition-all duration-500 hover:border-primary/40 sm:p-6">
             <h3 className="text-primary font-semibold text-lg mb-2">Mobile</h3>
             <p className="text-white/90 break-all font-medium">
               +91 8446862383
@@ -95,12 +95,12 @@ export const Contact = () => {
           initial={{ opacity: 0, x: 30 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          className="w-full lg:w-2/3 bg-[#1a1a1a] border border-white/10 p-8 md:p-10 rounded-3xl transition-all duration-500 hover:border-white/20 relative overflow-hidden"
+          className="relative w-full overflow-hidden rounded-3xl border border-white/10 bg-[#1a1a1a] p-5 transition-all duration-500 hover:border-white/20 sm:p-6 md:p-8 lg:flex-[2]"
         >
           <div className="absolute -top-24 -right-24 w-48 h-48 bg-primary/5 rounded-full blur-3xl" />
 
           <form onSubmit={handleSubmit} className="relative z-10 space-y-5">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
               <div className="space-y-2">
                 <label className="text-xs uppercase tracking-widest text-gray-500 ml-1">
                   Your Role
@@ -112,7 +112,7 @@ export const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full p-4 rounded-2xl bg-white/5 border border-white/10 text-white outline-none transition-all duration-300 focus:border-primary focus:bg-white/10"
+                  className="w-full rounded-2xl border border-white/10 bg-white/5 p-3 text-white outline-none transition-all duration-300 focus:border-primary focus:bg-white/10 sm:p-4"
                 />
               </div>
               <div className="space-y-2">
@@ -126,7 +126,7 @@ export const Contact = () => {
                   value={formData.mobile}
                   onChange={handleChange}
                   required
-                  className="w-full p-4 rounded-2xl bg-white/5 border border-white/10 text-white outline-none transition-all duration-300 focus:border-primary focus:bg-white/10"
+                  className="w-full rounded-2xl border border-white/10 bg-white/5 p-3 text-white outline-none transition-all duration-300 focus:border-primary focus:bg-white/10 sm:p-4"
                 />
               </div>
             </div>
@@ -142,7 +142,7 @@ export const Contact = () => {
                 value={formData.email}
                 onChange={handleChange}
                 required
-                className="w-full p-4 rounded-2xl bg-white/5 border border-white/10 text-white outline-none transition-all duration-300 focus:border-primary focus:bg-white/10"
+                className="w-full rounded-2xl border border-white/10 bg-white/5 p-3 text-white outline-none transition-all duration-300 focus:border-primary focus:bg-white/10 sm:p-4"
               />
             </div>
 
@@ -156,7 +156,7 @@ export const Contact = () => {
                 value={formData.message}
                 onChange={handleChange}
                 required
-                className="w-full p-4 rounded-2xl bg-white/5 border border-white/10 text-white h-32 resize-none outline-none transition-all duration-300 focus:border-primary focus:bg-white/10"
+                className="h-32 w-full resize-none rounded-2xl border border-white/10 bg-white/5 p-3 text-white outline-none transition-all duration-300 focus:border-primary focus:bg-white/10 sm:p-4"
               />
             </div>
 

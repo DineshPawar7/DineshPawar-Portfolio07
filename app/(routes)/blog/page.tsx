@@ -18,9 +18,7 @@ export default function BlogIndex() {
         <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
           Blog
         </h1>
-        <p className="text-gray-300 text-lg leading-relaxed mb-10">
-          Practical guides for business owners planning a website or an online store.
-        </p>
+      
         <div className="space-y-4">
           {blogs.map((page) => (
             <Link

@@ -70,13 +70,13 @@ const itemVariants = {
 export const Projects = () => {
   return (
     <section id="projects" className="w-full mx-auto text-white">
-      <motion.h2
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="text-[clamp(2.2rem,8vw,60px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left uppercase"
-      >
-        Professional <span className="text-primary block md:inline">Projects</span>
+    <motion.h2
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  className="mb-7 text-left text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl md:mb-9 lg:text-4xl"
+>
+        Professional <span className="text-primary">Projects</span>
       </motion.h2>
 
       <motion.div
@@ -84,7 +84,7 @@ export const Projects = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: '-50px' }}
-        className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-[1100px] mx-auto"
+        className="mx-auto grid max-w-[1100px] grid-cols-1 gap-6 md:grid-cols-2 md:gap-8"
       >
         {projectsData.map((project) => (
           <motion.div
@@ -93,7 +93,7 @@ export const Projects = () => {
             className="group relative bg-[#1a1a1a] border border-white/10 rounded-[1rem] overflow-hidden transition-all duration-500 hover:border-primary/40 flex flex-col h-full shadow-2xl"
           >
             {/* Image Container */}
-            <div className="relative h-[240px] w-full overflow-hidden bg-dark">
+            <div className="relative aspect-video w-full overflow-hidden bg-dark">
               {typeof project.img === 'object' ? (
                 <Image
                   src={project.img}
@@ -113,8 +113,8 @@ export const Projects = () => {
             </div>
 
             {/* Content Section */}
-            <div className="p-8 flex flex-col flex-grow text-center md:text-left">
-              <h3 className="text-2xl font-bold text-white group-hover:text-primary transition-colors duration-500">
+            <div className="flex flex-grow flex-col p-5 text-center sm:p-6 md:text-left md:p-8">
+              <h3 className="text-xl font-bold text-white transition-colors duration-500 group-hover:text-primary sm:text-2xl">
                 {project.title}
               </h3>
 

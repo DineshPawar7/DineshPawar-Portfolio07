@@ -42,13 +42,13 @@ export const YouTube = () => {
   };
 
   return (
-    <section className="w-full mx-auto px-2 text-white">
-      <motion.h2
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="text-[clamp(2.2rem,8vw,60px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left uppercase"
-      >
+    <section className="mx-auto w-full text-white">
+    <motion.h2
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  className="mb-7 text-left text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl md:mb-9 lg:text-4xl"
+>
         Latest YouTube <span className="text-primary">Videos</span>
       </motion.h2>
 
@@ -61,7 +61,7 @@ export const YouTube = () => {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8"
+          className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8"
         >
           {videos.map((video, index) => {
             const videoId = getVideoId(video.link);
@@ -73,7 +73,7 @@ export const YouTube = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="group relative bg-[#1a1a1a] border border-white/10 p-3 md:p-5 rounded-2xl md:rounded-3xl transition-all duration-500 hover:border-primary/40 flex flex-col h-full shadow-xl"
+                className="group relative flex h-full flex-col rounded-2xl border border-white/10 bg-[#1a1a1a] p-3 shadow-xl transition-all duration-500 hover:border-primary/40 sm:rounded-3xl sm:p-4"
               >
                 {/* Video Iframe */}
                 <div className="aspect-video w-full overflow-hidden rounded-xl md:rounded-2xl bg-black mb-4">
@@ -94,7 +94,7 @@ export const YouTube = () => {
 
                 {/* Video Info */}
                 <div className="flex flex-col flex-grow px-1">
-                  <h3 className="text-base md:text-lg font-semibold text-white/90 group-hover:text-primary line-clamp-2 transition-colors duration-500 leading-snug min-h-[3rem]">
+                  <h3 className="min-h-[3rem] text-base font-semibold leading-snug text-white/90 transition-colors duration-500 group-hover:text-primary line-clamp-2 sm:text-lg">
                     {video.title}
                   </h3>
 
@@ -103,7 +103,7 @@ export const YouTube = () => {
                     href={video.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-4 inline-flex items-center text-[10px] md:text-xs font-bold uppercase tracking-widest text-gray-400 group-hover:text-white transition-all duration-500"
+                    className="mt-4 inline-flex items-center text-xs font-bold uppercase tracking-wider text-gray-400 transition-all duration-500 group-hover:text-white"
                   >
                     Watch on YouTube
                     <span className="ml-2 transform group-hover:translate-x-1 transition-transform">

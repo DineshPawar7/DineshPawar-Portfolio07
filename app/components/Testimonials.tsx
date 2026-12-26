@@ -32,12 +32,12 @@ const itemVariants = {
 export const Testimonials = () => {
   return (
     <section className="w-full py-12 px-2">
-      <motion.h2
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="text-[clamp(2.2rem,8vw,60px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left uppercase"
-      >
+    <motion.h2
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  className="text-[clamp(1.8rem,6vw,48px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left"
+>
         Client <span className="text-primary">Testimonials</span>
       </motion.h2>
 

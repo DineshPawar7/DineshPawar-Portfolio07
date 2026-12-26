@@ -90,13 +90,13 @@ const itemVariants = {
 
 export const SkillsAndTools = () => {
   return (
-    <section id="skills" className="w-full px-2 mx-auto text-white">
-      <motion.h2
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="text-[clamp(2.2rem,8vw,60px)] font-bold mb-6 md:mb-16 text-white leading-tight text-center md:text-left uppercase"
-      >
+    <section id="skills" className="mx-auto w-full text-white">
+    <motion.h2
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  className="mb-7 text-left text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl md:mb-9 lg:text-4xl"
+>
         Tools & <span className="text-primary">Technologies</span>
       </motion.h2>
 
@@ -105,18 +105,18 @@ export const SkillsAndTools = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true }}
-        className="grid grid-cols-1 lg:grid-cols-2 gap-10"
+        className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-8"
       >
         {Object.entries(skillData).map(([category, items]) => (
           <motion.div
             key={category}
             variants={itemVariants}
-            className="bg-[#1a1a1a] border border-white/5 rounded-3xl p-6 md:p-8 transition-all duration-500 hover:border-primary/30"
+            className="rounded-3xl border border-white/5 bg-[#1a1a1a] p-5 transition-all duration-500 hover:border-primary/30 sm:p-6 md:p-8"
           >
             {/* Category Title */}
-            <div className="flex items-center gap-4 mb-8">
+            <div className="mb-6 flex items-center gap-3 sm:mb-8 sm:gap-4">
               <div className="h-[2px] w-8 bg-primary" />
-              <h3 className="text-xl md:text-2xl font-semibold text-white/90 tracking-wide">
+              <h3 className="text-lg font-semibold tracking-wide text-white/90 sm:text-xl md:text-2xl">
                 {category}
               </h3>
             </div>
@@ -126,12 +126,12 @@ export const SkillsAndTools = () => {
               {items.map((item) => (
                 <div
                   key={item.name}
-                  className="group flex flex-col items-center justify-center p-4 rounded-2xl bg-white/5 border border-white/5 transition-all duration-500 hover:bg-primary hover:border-transparent"
+                  className="group flex flex-col items-center justify-center rounded-2xl border border-white/5 bg-white/5 p-3 transition-all duration-500 hover:border-transparent hover:bg-primary sm:p-4"
                 >
-                  <div className="text-3xl md:text-4xl text-primary group-hover:text-black transition-colors duration-500 mb-3">
+                  <div className="mb-3 text-2xl text-primary transition-colors duration-500 group-hover:text-black sm:text-3xl">
                     {item.icon}
                   </div>
-                  <p className="text-xs md:text-sm font-medium text-white/70 group-hover:text-black transition-colors duration-500 text-center">
+                  <p className="text-center text-xs font-medium text-white/70 transition-colors duration-500 group-hover:text-black sm:text-sm">
                     {item.name}
                   </p>
                 </div>

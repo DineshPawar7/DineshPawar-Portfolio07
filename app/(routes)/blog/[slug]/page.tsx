@@ -24,5 +24,9 @@ export default function BlogPage({ params }: { params: { slug: string } }) {
     | SeoPage
     | undefined;
   if (!page) notFound();
-  return <SeoPageRenderer page={page} />;
+  return (
+    <div className="rounded-3xl border bg-[#1e1e1f] px-4 pb-8 pt-8 sm:px-6 md:px-8 md:pb-12 md:pt-1">
+      <SeoPageRenderer page={page} />
+    </div>
+  );
 }

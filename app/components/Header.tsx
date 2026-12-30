@@ -4,9 +4,8 @@ export const menuItems = [
   { id: 'home', label: 'Home' },
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
-  
   { id: 'contact', label: 'Contact' },
-  { id: 'blog', label: 'Blog' },
+  { id: 'blog', label: 'Build in Public' },
 ] as const;
 
 export type MenuItemId = (typeof menuItems)[number]['id'];

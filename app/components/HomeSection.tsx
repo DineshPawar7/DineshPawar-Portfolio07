@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { TbArrowRightCircle, TbDownload } from 'react-icons/tb';
 import { Header } from './Header';
@@ -77,6 +78,14 @@ export const HomeSection = ({
                 Hire as Freelancer
                 <TbArrowRightCircle className="text-2xl transition-transform group-hover:translate-x-1 group-hover:-rotate-45" />
               </motion.button>
+
+              <Link
+                href="/built-in-public"
+                className="group flex items-center gap-2 px-2 py-4 font-semibold text-gray-300 transition-colors hover:text-primary"
+              >
+                Build in Public
+                <TbArrowRightCircle className="text-2xl transition-transform group-hover:translate-x-1 group-hover:-rotate-45" />
+              </Link>
             </div>
           </motion.div>
 

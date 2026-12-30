@@ -10,20 +10,34 @@ export default function LayoutShell({ children }: { children: React.ReactNode })
   const pathname = usePathname();
   const isCreatorSection =
     pathname.startsWith('/tools') || pathname.startsWith('/resources');
+  const isAdminSection = pathname.startsWith('/admin');
+  const isBuildInPublic = pathname.startsWith('/built-in-public');
 
   const hideProfileCard = [
     '/freelance-web-developer',
     '/freelancer',
     '/website-developer-vaijapur',
     '/website-developer-chhatrapati-sambhajinagar',
-  ].includes(pathname);
+    '/built-in-public',
+  ].some((p) => pathname === p || pathname.startsWith('/built-in-public/'));
 
-  if (isCreatorSection) {
+  if (isCreatorSection || isAdminSection) {
     return (
       <>
-        <SiteHeader />
+        {!isAdminSection && <SiteHeader />}
         <main className="min-h-screen">{children}</main>
-        <SiteFooter />
+        {!isAdminSection && <SiteFooter />}
+      </>
+    );
+  }
+
+  if (isBuildInPublic) {
+    return (
+      <>
+        <div className="mx-auto max-w-6xl min-h-screen px-3 sm:px-6 lg:px-8 py-4 md:py-10">
+          <main>{children}</main>
+        </div>
+        <HireMePopup />
       </>
     );
   }
